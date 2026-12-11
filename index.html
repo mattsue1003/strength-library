@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=3">
+<link rel="stylesheet" href="app.css?v=5">
 </head>
 <body data-u="支" data-unit="支影片">
 <div class="nav">
@@ -97,6 +97,7 @@
       <p class="m-channel"><a id="m-channel" target="_blank" rel="noopener"></a><span id="m-stats"></span></p>
       <div class="m-actions">
         <button id="m-fav" class="btn" type="button"></button>
+        <button id="m-rx" class="btn rx" type="button" data-rx="" aria-pressed="false">＋ 加入運動菜單</button>
         <a id="m-yt" class="btn primary" target="_blank" rel="noopener">在 YouTube 開啟</a>
         <button id="m-copy" class="btn" type="button">複製連結</button>
       </div>
@@ -110,11 +111,12 @@
 </div>
 <div id="toast" class="toast" hidden></div>
 
-<script src="data.js?v=3"></script>
-<script src="moves-data.js?v=3"></script>
-<script src="app.js?v=3"></script>
+<script src="data.js?v=5"></script>
+<script src="moves-data.js?v=5"></script>
+<script src="app.js?v=5"></script>
 <script>[].forEach.call(document.querySelectorAll('.n-moves'),function(e){e.textContent=(window.STRENGTH_MOVES||[]).length});</script>
-<script src="ui.js?v=3"></script>
+<script src="ui.js?v=5"></script>
+<script src="rx.js?v=5"></script>
 <script>document.getElementById('tab-v').textContent=(window.STRENGTH_VIDEOS||[]).length;document.getElementById('tab-m').textContent=(window.STRENGTH_MOVES||[]).length;</script>
 <script src="https://mattsue1003.github.io/oth-report-button/report.js" data-site="居家肌力訓練資料庫" defer></script>
 <script>

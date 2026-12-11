@@ -68,6 +68,7 @@
     return '<article class="card">' +
       '<button type="button" class="star" data-fav="' + esc(m.id) + '" aria-pressed="' + fav + '" aria-label="' +
         (fav ? '取消收藏' : '加入收藏') + '">' + (fav ? '★' : '☆') + '</button>' +
+      '<button type="button" class="addrx" data-rx="m:' + esc(m.id) + '" aria-pressed="false" aria-label="加入運動菜單">＋</button>' +
       '<button type="button" class="cardbtn" data-open="' + i + '" data-mid="' + esc(m.id) + '">' +
         '<div class="thumb"><img loading="lazy" alt="" src="' + img(m, 2) + '" data-still="' + img(m, 2) + '" data-gif="' + img(m, 'gif') + '">' +
         '<span class="badge" data-p="' + esc(m.parts[0]) + '">' + esc(m.parts[0]) + '</span><span class="badge gif">GIF</span></div>' +
@@ -188,6 +189,7 @@
     $('m-prev').disabled = i === 0;
     $('m-next').disabled = i === shown.length - 1;
     syncModalFav();
+    $('m-rx').setAttribute('data-rx', 'm:' + m.id); if (window.RX) RX.sync();
     $('modal').hidden = false;
     $('modal').scrollTop = 0;
     document.body.style.overflow = 'hidden';

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex">
+<title>運動菜單｜居家肌力訓練資料庫</title>
+<meta name="description" content="把動作與影片排成一份運動菜單，產生一個網頁連結，用 LINE 傳給個案、家屬或學生。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=5">
+</head>
+<body data-plan>
+<div class="nav">
+  <div class="wrap top">
+    <span class="brand" aria-label="肌力訓練資料庫"><i>肌</i><i>力</i><i>訓</i><i>練</i><i>資</i><i>料</i><i>庫</i></span>
+    <nav class="tabs" aria-label="資料庫" id="p-tabs"><a href="index.html">影片庫</a><a href="moves.html">動作圖鑑</a></nav>
+  </div>
+</div>
+
+<!-- 編輯：治療師、教練排菜單 -->
+<main class="wrap plan" id="edit" hidden>
+  <header class="p-head">
+    <p class="eyebrow">EXERCISE PLAN BUILDER</p>
+    <h1>開立運動菜單</h1>
+    <p class="p-lead">把挑好的動作和影片排成一份菜單，產生一個網頁連結，用 LINE 傳給個案、家屬或學生。對方不用安裝任何東西，點開就能看動圖和做法。</p>
+  </header>
+
+  <section class="p-card" aria-labelledby="h-info">
+    <h2 id="h-info">1　基本說明</h2>
+    <div class="p-form">
+      <label>菜單標題<input id="e-t" type="text" maxlength="40" placeholder="居家肌力運動菜單"></label>
+      <label>給誰（稱呼，可不填）<input id="e-to" type="text" maxlength="20" placeholder="例：王媽媽、週三班學員"></label>
+      <label>提供者（可不填）<input id="e-by" type="text" maxlength="30" placeholder="例：職能治療師 小修"></label>
+      <label>多久做一次<input id="e-f" type="text" maxlength="60" placeholder="每週 2–3 天，同一部位隔一天再練"></label>
+      <label class="wide">整體叮嚀（可不填）<textarea id="e-n" rows="3" maxlength="300" placeholder="例：先做 5 分鐘暖身；做的時候旁邊要有穩固的椅子；會痛就停。"></textarea></label>
+    </div>
+    <p class="p-hint">這些內容會放在分享連結裡，拿到連結的人都看得到，請不要填全名、身分證字號或病歷資料。</p>
+  </section>
+
+  <section class="p-card" aria-labelledby="h-items">
+    <h2 id="h-items">2　動作與影片 <small id="e-count"></small></h2>
+    <ol class="p-items" id="e-items"></ol>
+    <div class="p-empty" id="e-empty" hidden>
+      <p>菜單還是空的。到動作圖鑑或影片庫，點卡片右上角的「＋」就能加進來。</p>
+    </div>
+    <div class="p-add">
+      <a class="btn primary" href="moves.html">＋ 從動作圖鑑挑</a>
+      <a class="btn" href="index.html">＋ 從影片庫挑</a>
+      <button class="btn danger" id="e-clear" type="button" hidden>清空菜單</button>
+    </div>
+  </section>
+
+  <section class="p-card" aria-labelledby="h-share">
+    <h2 id="h-share">3　產生網頁，傳給對方</h2>
+    <div id="e-share-off" class="p-empty"><p>先加入至少一個動作或影片。</p></div>
+    <div id="e-share" hidden>
+      <label class="p-url">分享連結<input id="e-url" type="text" readonly></label>
+      <div class="p-add">
+        <button class="btn primary" id="e-copy" type="button">複製連結</button>
+        <a class="btn line" id="e-line" target="_blank" rel="noopener">用 LINE 傳送</a>
+        <button class="btn" id="e-native" type="button" hidden>其他分享方式</button>
+        <a class="btn" id="e-preview" target="_blank" rel="noopener">預覽對方看到的畫面</a>
+      </div>
+      <p class="p-hint">菜單內容就存在連結裡：之後改了菜單，要重新複製新的連結再傳一次；舊連結看到的還是舊內容。</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>菜單草稿只存在這台裝置的瀏覽器裡，不會上傳。這裡的動作與劑量是一般性的運動建議，開立前請依對象的狀況調整。</p>
+  </footer>
+</main>
+
+<!-- 檢視：個案、家屬、學生打開連結看到的畫面 -->
+<main class="wrap plan view" id="view" hidden>
+  <header class="p-head">
+    <p class="eyebrow" id="v-eyebrow">我的運動菜單</p>
+    <h1 id="v-title"></h1>
+    <p class="v-meta" id="v-meta"></p>
+    <div class="v-freq" id="v-freq" hidden><b>多久做一次</b><span></span></div>
+    <div class="v-note" id="v-note" hidden><b>叮嚀</b><span></span></div>
+    <p class="v-tools"><button class="btn" id="v-print" type="button">列印這份菜單</button></p>
+  </header>
+  <ol class="v-items" id="v-items"></ol>
+  <footer class="foot">
+    <p><strong>請注意：</strong>這是一般性的運動建議，不能取代醫師或治療師的診斷與治療。運動時旁邊要有穩固的椅子或牆可以扶；出現胸悶、頭暈、喘不過氣或關節劇痛，請立刻停下來休息，並告訴提供這份菜單的人。</p>
+    <p>動作示意圖是用 Google Gemini 生成的 AI 插畫，動圖只有起始與終點兩個姿勢，請以文字步驟為準。影片內容屬於各 YouTube 頻道。</p>
+    <p><a href="moves.html">居家肌力訓練資料庫</a>　·　<a href="plan.html">我也要排一份菜單</a></p>
+  </footer>
+</main>
+
+<main class="wrap plan" id="bad" hidden>
+  <header class="p-head">
+    <h1>這個連結打不開</h1>
+    <p class="p-lead">連結可能在複製時被截斷了。請對方再傳一次完整的連結，或是到<a href="moves.html">動作圖鑑</a>自己看看。</p>
+  </header>
+</main>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="data.js?v=5"></script>
+<script src="moves-data.js?v=5"></script>
+<script src="rx.js?v=5"></script>
+<script src="plan.js?v=5"></script>
+<script src="https://mattsue1003.github.io/oth-report-button/report.js" data-site="居家肌力訓練資料庫" defer></script>
+<script>
+window.addEventListener('load',function(){
+  (function shrink(n){
+    var host=document.querySelector('[data-oth-report]');
+    if(!host||!host.shadowRoot){if(n<20)setTimeout(function(){shrink(n+1)},300);return}
+    var s=document.createElement('style');
+    s.textContent='.fab{left:14px!important;right:auto!important;bottom:14px!important;width:34px!important;height:34px!important;min-width:0!important;padding:0!important;gap:0!important;justify-content:center!important;border-radius:50%!important;overflow:hidden!important;font-size:0!important;white-space:nowrap!important;opacity:.75}.fab svg{width:16px!important;height:16px!important;flex:none;margin:0!important}@media (hover:hover){.fab:hover{width:auto!important;padding:0 14px!important;gap:6px!important;font-size:13px!important;border-radius:99px!important;opacity:1}}';
+    host.shadowRoot.appendChild(s);
+  })(0);
+});
+</script>
+</body>
+</html>
