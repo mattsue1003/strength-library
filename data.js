@@ -1,5 +1,5 @@
 // 由 build.py 產生，請勿手改
-window.STRENGTH_UPDATED = "2026-12-11";
+window.STRENGTH_UPDATED = "2026-12-12";
 window.STRENGTH_VIDEOS = [
  {
   "id": "nbgF_8kinjg",
