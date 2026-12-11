@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>居家肌力訓練影片資料庫｜預防肌少症</title>
+<meta name="description" content="把 YouTube 上國內外適合中高齡在家做的徒手肌力訓練影片，依部位、姿勢、難度、對象、器材整理好，可搜尋、篩選、收藏；另有動作圖鑑，附起始到終點的動圖與訓練肌肉圖。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=3">
+</head>
+<body data-u="支" data-unit="支影片">
+<div class="nav">
+  <div class="wrap top">
+    <span class="brand" aria-label="肌力訓練資料庫"><i>肌</i><i>力</i><i>訓</i><i>練</i><i>資</i><i>料</i><i>庫</i></span>
+    <nav class="tabs" aria-label="資料庫"><a href="index.html" aria-current="page">影片庫<small id="tab-v"></small></a><a href="moves.html">動作圖鑑<small id="tab-m"></small></a></nav>
+  </div>
+</div>
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-main">
+      <p class="eyebrow">HOME STRENGTH VIDEO LIBRARY</p>
+      <h1 class="title">居家<b>肌力</b>訓練影片庫</h1>
+      <p class="lede">不用上健身房，一張椅子、一面牆就能練。國內外適合中高齡的徒手肌力影片，依部位、姿勢、難度分好類，一起把肌肉存起來、預防肌少症。</p>
+      <div class="picks"><span>常用</span><button type="button" class="pick" data-facet="pose" data-val="坐椅子">坐椅子</button><button type="button" class="pick" data-facet="level" data-val="入門">入門</button><button type="button" class="pick" data-facet="aud" data-val="銀髮">銀髮</button><button type="button" class="pick" data-facet="gear" data-val="彈力帶">彈力帶</button><button type="button" class="pick" data-facet="aud" data-val="團體帶領">團體帶領</button></div>
+      <div class="stats"><div class="stat"><b id="total">0</b><span>支影片</span></div><div class="stat"><b id="s-long">0</b><span>長影片</span></div><div class="stat"><b id="s-short">0</b><span>短影音</span></div><div class="stat"><b id="s-lang">0</b><span>種語言</span></div></div>
+    </div>
+    <div class="bodymap" id="bodymap" aria-label="用訓練部位篩選"></div>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap bar-in">
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="q" type="search" placeholder="搜尋：深蹲、椅子、彈力帶、防跌、頻道名稱…" autocomplete="off" aria-label="搜尋影片"></label>
+    <button id="favOnly" class="toggle" type="button" aria-pressed="false" title="只看收藏"><i>★</i><span class="lbl">收藏</span><span id="favCount"></span></button>
+    <button id="filterBtn" class="fbtn" type="button">篩選<b id="filterN"></b></button>
+  </div>
+</div>
+
+<main class="wrap layout">
+  <aside class="filters" aria-label="篩選">
+    <div class="sheet-head"><span>篩選</span><button id="sheetClose" type="button" aria-label="關閉篩選">×</button></div>
+    <div class="frows">
+      <div class="frow"><span class="flabel">部位</span><div class="chips" id="f-parts"></div></div>
+      <div class="frow"><span class="flabel">姿勢</span><div class="chips" id="f-pose"></div></div>
+      <div class="frow"><span class="flabel">難度</span><div class="chips" id="f-level"></div></div>
+      <div class="frow"><span class="flabel">對象</span><div class="chips" id="f-aud"></div></div>
+      <div class="frow"><span class="flabel">器材</span><div class="chips" id="f-gear"></div></div>
+      <div class="frow"><span class="flabel">片長</span><div class="chips" id="f-len"></div></div>
+      <div class="frow"><span class="flabel">語言</span><div class="chips" id="f-lang"></div></div>
+    </div>
+    <div class="sheet-foot"><button id="sheetClear" class="btn" type="button">全部重設</button><button id="sheetDone" class="btn primary" type="button">看結果</button></div>
+  </aside>
+  <div class="content">
+    <div class="status">
+      <span id="count" aria-live="polite"></span>
+      <span class="status-actions">
+        <button id="clear" class="link" type="button" hidden>清除篩選</button>
+        <button id="copyFav" class="link" type="button" hidden>複製收藏清單</button>
+        <label class="sort">排序
+          <select id="sort" aria-label="排序方式">
+            <option value="views">觀看數多到少</option>
+            <option value="likes">按讚數多到少</option>
+            <option value="short">片長短到長</option>
+          </select>
+        </label>
+      </span>
+    </div>
+    <div class="active" id="active"></div>
+
+    <div id="grid"></div>
+    <p id="empty" class="empty" hidden></p>
+
+  <section class="cta"><div><h2>想知道每個動作練到哪裡？</h2><p><span class="n-moves"></span> 個不重複的徒手肌力動作，每個都有起始到終點的動圖、訓練肌肉圖、步驟與進退階。</p></div><a href="moves.html">打開動作圖鑑<span aria-hidden="true">→</span></a></section>
+
+  <footer class="foot">
+    <p><strong>使用前請留意：</strong>分類、難度與一句話說明是依影片標題與公開說明整理的，沒有逐支看完；實際動作與強度請先自行看過再帶。有胸悶、頭暈、關節疼痛、術後、骨質疏鬆或平衡不佳的人，請先由醫療專業人員評估。要怎麼排、做多少，可以看<a href="moves.html#guide">動作圖鑑裡的建議與文獻依據</a>。</p>
+    <p>收錄時參考觀看數與按讚數挑選；數字為整理當下的紀錄，之後會變動。影片皆嵌自 YouTube，版權屬原頻道所有；影片若被下架或關閉嵌入，請點「在 YouTube 開啟」。資料更新：<span id="updated"></span></p>
+    <p><strong>圖片來源：</strong>首頁的部位圖卡與動作圖鑑的示意圖，都是用 Google Gemini（Nano Banana 3 生圖模型）生成的 AI 插畫，畫面中的人物並非真人；動圖是把「起始」和「終點」兩張圖接起來循環播放，中間的過程請以文字步驟為準。肌肉圖的人體輪廓來自開源專案 <a href="https://github.com/HichamELBSI/react-native-body-highlighter" target="_blank" rel="noopener">react-native-body-highlighter</a>（MIT 授權，© 2022 ELABBASSI Hicham），上色為本站依各動作整理，標示的是主要出力的大肌群，並非完整解剖圖。</p>
+    <p>如果你是某張圖片或某支影片的權利人，認為這裡的使用不妥，或發現內容有誤，請用左下角的回報按鈕告訴我們，會盡快更正、下架或更換。</p>
+  </footer>
+  </div>
+</main>
+<div class="scrim" id="scrim"></div>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="modal-box" id="m-box">
+    <button id="m-close" class="m-close" type="button" aria-label="關閉">×</button>
+    <div class="player" id="m-player"><div id="m-frame"></div></div>
+    <div class="m-info">
+      <div class="m-tags" id="m-tags"></div>
+      <h2 id="m-title"></h2>
+      <p class="m-note" id="m-note"></p>
+      <p class="m-channel"><a id="m-channel" target="_blank" rel="noopener"></a><span id="m-stats"></span></p>
+      <div class="m-actions">
+        <button id="m-fav" class="btn" type="button"></button>
+        <a id="m-yt" class="btn primary" target="_blank" rel="noopener">在 YouTube 開啟</a>
+        <button id="m-copy" class="btn" type="button">複製連結</button>
+      </div>
+      <div class="m-nav">
+        <button id="m-prev" class="btn" type="button">← 上一支</button>
+        <span id="m-pos"></span>
+        <button id="m-next" class="btn" type="button">下一支 →</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="data.js?v=3"></script>
+<script src="moves-data.js?v=3"></script>
+<script src="app.js?v=3"></script>
+<script>[].forEach.call(document.querySelectorAll('.n-moves'),function(e){e.textContent=(window.STRENGTH_MOVES||[]).length});</script>
+<script src="ui.js?v=3"></script>
+<script>document.getElementById('tab-v').textContent=(window.STRENGTH_VIDEOS||[]).length;document.getElementById('tab-m').textContent=(window.STRENGTH_MOVES||[]).length;</script>
+<script src="https://mattsue1003.github.io/oth-report-button/report.js" data-site="居家肌力訓練資料庫" defer></script>
+<script>
+window.addEventListener('load',function(){
+  (function shrink(n){
+    var host=document.querySelector('[data-oth-report]');
+    if(!host||!host.shadowRoot){if(n<20)setTimeout(function(){shrink(n+1)},300);return}
+    var s=document.createElement('style');
+    s.textContent='.fab{left:14px!important;right:auto!important;bottom:14px!important;width:34px!important;height:34px!important;min-width:0!important;padding:0!important;gap:0!important;justify-content:center!important;border-radius:50%!important;overflow:hidden!important;font-size:0!important;white-space:nowrap!important;opacity:.75}.fab svg{width:16px!important;height:16px!important;flex:none;margin:0!important}@media (hover:hover){.fab:hover{width:auto!important;padding:0 14px!important;gap:6px!important;font-size:13px!important;border-radius:99px!important;opacity:1}}';
+    host.shadowRoot.appendChild(s);
+  })(0);
+});
+</script>
+</body>
+</html>

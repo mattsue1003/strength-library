@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>居家肌力訓練動作圖鑑｜動圖＋訓練肌肉圖</title>
+<meta name="description" content="不重複的居家徒手肌力動作：每個動作有起始到終點的動圖、主要與輔助肌群的肌肉圖、中文步驟、建議組數次數、進階與退階、注意事項，並附劑量建議的文獻依據。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=3">
+</head>
+<body data-u="個" data-unit="個動作">
+<div class="nav">
+  <div class="wrap top">
+    <span class="brand" aria-label="肌力訓練資料庫"><i>肌</i><i>力</i><i>訓</i><i>練</i><i>資</i><i>料</i><i>庫</i></span>
+    <nav class="tabs" aria-label="資料庫"><a href="index.html">影片庫<small id="tab-v"></small></a><a href="moves.html" aria-current="page">動作圖鑑<small id="tab-m"></small></a></nav>
+  </div>
+</div>
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-main">
+      <p class="eyebrow">HOME STRENGTH MOVE GUIDE</p>
+      <h1 class="title">居家<b>肌力</b>動作圖鑑</h1>
+      <p class="lede">一個動作一張卡。看動圖知道怎麼做，看肌肉圖知道練到哪裡；太難、太簡單都有對應的做法，挑幾個就能排成一套預防肌少症的居家訓練。</p>
+      <div class="picks"><span>常用</span><button type="button" class="pick" data-facet="pose" data-val="坐椅子">坐椅子</button><button type="button" class="pick" data-facet="level" data-val="入門">入門</button><button type="button" class="pick" data-facet="gear" data-val="彈力帶">彈力帶</button><button type="button" class="pick" data-facet="gear" data-val="水瓶">水瓶</button><button type="button" class="pick" data-facet="pose" data-val="地板">地板</button></div>
+      <div class="stats"><div class="stat"><b id="total">0</b><span>個動作</span></div><div class="stat"><b id="s-chair">0</b><span>坐椅子做</span></div><div class="stat"><b id="s-easy">0</b><span>入門</span></div><div class="stat"><b id="s-mus">0</b><span>個肌群</span></div></div>
+    </div>
+    <div class="bodymap" id="bodymap" aria-label="用訓練部位篩選"></div>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap bar-in">
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="q" type="search" placeholder="搜尋：深蹲、股四頭肌、彈力帶、握力、防跌…" autocomplete="off" aria-label="搜尋動作"></label>
+    <button id="favOnly" class="toggle" type="button" aria-pressed="false" title="只看收藏"><i>★</i><span class="lbl">收藏</span><span id="favCount"></span></button>
+    <button id="filterBtn" class="fbtn" type="button">篩選<b id="filterN"></b></button>
+  </div>
+</div>
+
+<main class="wrap layout">
+  <aside class="filters" aria-label="篩選">
+    <div class="sheet-head"><span>篩選</span><button id="sheetClose" type="button" aria-label="關閉篩選">×</button></div>
+    <div class="frows">
+      <div class="frow"><span class="flabel">部位</span><div class="chips" id="f-parts"></div></div>
+      <div class="frow"><span class="flabel">姿勢</span><div class="chips" id="f-pose"></div></div>
+      <div class="frow"><span class="flabel">難度</span><div class="chips" id="f-level"></div></div>
+      <div class="frow"><span class="flabel">器材</span><div class="chips" id="f-gear"></div></div>
+      <div class="frow"><span class="flabel">主要肌群</span><div class="chips" id="f-muscle"></div></div>
+    </div>
+    <div class="sheet-foot"><button id="sheetClear" class="btn" type="button">全部重設</button><button id="sheetDone" class="btn primary" type="button">看結果</button></div>
+  </aside>
+  <div class="content">
+    <div class="status">
+      <span id="count" aria-live="polite"></span>
+      <span class="status-actions">
+        <button id="clear" class="link" type="button" hidden>清除篩選</button>
+        <button id="copyFav" class="link" type="button" hidden>複製收藏的動作說明</button>
+        <a class="link" href="#guide">怎麼排、做多少？</a>
+      </span>
+    </div>
+    <div class="active" id="active"></div>
+
+    <div id="grid"></div>
+    <p id="empty" class="empty" hidden></p>
+
+  <section class="guide" id="guide">
+    <h2>怎麼排、做多少？</h2>
+    <p>肌肉要「練到有點吃力」才會長。下面的數字整理自國際高齡運動共識（ICFSR 2021）與世界衛生組織 2020 年身體活動指引，是給一般中高齡者的通則，不能取代個別的運動處方。</p>
+    <ul class="rx">
+      <li><b>2–3 <span>天／週</span></b><strong>每週練 2–3 天</strong><small>同一個部位至少隔一天再練。世衛建議所有成人每週至少 2 天做肌力活動。</small></li>
+      <li><b>8–12 <span>下</span> × 1–3 <span>組</span></b><strong>每個動作的份量</strong><small>新手從 1–2 組開始，慢慢加到 2–3 組；組和組之間休息 1–3 分鐘。</small></li>
+      <li><b>6–10 <span>個動作</span></b><strong>一次練的動作數</strong><small>上肢、下肢的大肌群都要有；剛開始可以先挑 3–4 個，像坐到站、登階這類生活動作優先。</small></li>
+      <li><b>有點吃力</b><strong>強度怎麼抓</strong><small>做完覺得「吃力」到「很吃力」（自覺費力 6–20 分量表的 15–18 分），但不必做到完全做不動。</small></li>
+      <li><b>變輕鬆就加難度</b><strong>要持續進步</strong><small>不再覺得吃力時，就換成每個動作裡的「太簡單」做法；徒手不夠了，再加彈力帶或水瓶。</small></li>
+      <li><b>起來快、回去慢</b><strong>順便練爆發力</strong><small>像從椅子站起來時可以快一點，坐回去放慢。先把姿勢做穩再加速，膝或肩有傷的人先不要。</small></li>
+    </ul>
+    <details>
+      <summary>誠實說：在家徒手練，效果有多少？</summary>
+      <p>統合分析顯示，沒有人督導的居家阻力訓練是安全的，對下肢肌力和「坐到站」有小到中等的幫助（Mañas 2021、Chaabene 2021）；彈力帶訓練對長者肌力也有效（Martins 2013）。但國際共識也提醒，負荷太輕的居家運動，增加肌力的效果明顯不如較高強度的訓練。所以重點不是「有做就好」，而是要一直往「有點吃力」調整。世衛另外建議長者每週 3 天以上做結合平衡與肌力的多元運動來防跌，可以搭配站姿、單腳的動作一起練。</p>
+    </details>
+    <details>
+      <summary>什麼情況要先問醫師或治療師？</summary>
+      <ul>
+        <li>沒有禁忌症、強度不超過快走或日常活動的人，一般不需要先就醫才能開始；從少量做起，再慢慢增加。</li>
+        <li>有下列狀況請先讓醫師評估：胸悶胸痛或不穩定的心臟病、心衰竭惡化、未控制的心律不整、血壓很高且未控制（約 160/100 mmHg 以上）、嚴重主動脈瓣狹窄、糖尿病視網膜病變、近期手術或骨折、裝有心臟節律器。</li>
+        <li>骨質疏鬆：從較輕的強度開始，避免彎腰駝背與大幅度扭轉；關節疼痛：只在不痛的範圍做，發作時可以改成不動關節的等長用力。</li>
+        <li>運動中出現胸痛、喘不過氣、頭暈、冒冷汗或新的疼痛，請停下來；增加運動量後出現新的症狀，應該就醫。</li>
+        <li>全程不要憋氣：用力時吐氣，或邊做邊數出聲音。</li>
+      </ul>
+    </details>
+    <details>
+      <summary>參考文獻（經 PubMed 查證）</summary>
+      <ol>
+        <li>Izquierdo M, et al. International Exercise Recommendations in Older Adults (ICFSR): Expert Consensus Guidelines. J Nutr Health Aging. 2021;25(7):824-853. <a href="https://doi.org/10.1007/s12603-021-1665-8" target="_blank" rel="noopener">doi:10.1007/s12603-021-1665-8</a>（頻率、組數、次數、強度、休息、進展、爆發力）</li>
+        <li>Bull FC, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451-1462. <a href="https://doi.org/10.1136/bjsports-2020-102955" target="_blank" rel="noopener">doi:10.1136/bjsports-2020-102955</a>（每週至少 2 天肌力、長者每週 3 天多元運動、是否需先就醫）</li>
+        <li>Fragala MS, et al. Resistance Training for Older Adults: Position Statement From the National Strength and Conditioning Association. J Strength Cond Res. 2019;33(8):2019-2052. <a href="https://doi.org/10.1519/JSC.0000000000003230" target="_blank" rel="noopener">doi:10.1519/JSC.0000000000003230</a>（新手 10–15 下、不必做到力竭、禁忌症與各種狀況的調整）</li>
+        <li>Dent E, et al. International Clinical Practice Guidelines for Sarcopenia (ICFSR). J Nutr Health Aging. 2018. <a href="https://doi.org/10.1007/s12603-018-1139-9" target="_blank" rel="noopener">doi:10.1007/s12603-018-1139-9</a>（肌少症以阻力訓練為第一線，阻力可來自彈力帶與自身體重）</li>
+        <li>Chen LK, et al. Asian Working Group for Sarcopenia: 2019 Consensus Update. J Am Med Dir Assoc. 2020;21(3):300-307. <a href="https://doi.org/10.1016/j.jamda.2019.12.012" target="_blank" rel="noopener">doi:10.1016/j.jamda.2019.12.012</a>（握力、五次坐站等篩檢指標）</li>
+        <li>Mañas A, et al. Unsupervised home-based resistance training for community-dwelling older adults. Ageing Res Rev. 2021. <a href="https://doi.org/10.1016/j.arr.2021.101368" target="_blank" rel="noopener">doi:10.1016/j.arr.2021.101368</a></li>
+        <li>Chaabene H, et al. Home-based exercise programmes improve physical fitness of healthy older adults. Ageing Res Rev. 2021. <a href="https://doi.org/10.1016/j.arr.2021.101265" target="_blank" rel="noopener">doi:10.1016/j.arr.2021.101265</a></li>
+        <li>Martins WR, et al. Elastic resistance training to increase muscle strength in elderly. Arch Gerontol Geriatr. 2013. <a href="https://doi.org/10.1016/j.archger.2013.03.002" target="_blank" rel="noopener">doi:10.1016/j.archger.2013.03.002</a></li>
+      </ol>
+      <p>各動作的次數是依上述通則，並參考動作性質（等長停留、單側動作）調整的一般性建議；停留秒數類的動作沒有指引直接規定，屬於本站的實務建議。</p>
+    </details>
+  </section>
+
+  <section class="cta"><div><h2>想跟著影片一起做？</h2><p>國內外適合中高齡的居家肌力影片，依部位、姿勢、難度分好類。</p></div><a href="index.html">看肌力訓練影片<span aria-hidden="true">→</span></a></section>
+
+  <footer class="foot">
+    <p><strong>使用前請留意：</strong>本站是一般性的運動衛教資料，不是個別的運動處方。站著做的動作請在穩固的椅背、桌緣或牆邊進行；椅子要靠牆、不能有輪子。運動中不要憋氣，出現胸痛、喘、頭暈或關節劇痛請立刻停止。</p>
+    <p><strong>文字來源：</strong>動作步驟、進退階與提醒為本站自行撰寫；組數與次數依「怎麼排、做多少」所列文獻的通則整理。</p>
+    <p><strong>圖片來源：</strong>動作示意圖與首頁的部位圖卡，都是用 Google Gemini（Nano Banana 3 生圖模型）生成的 AI 插畫，畫面中的人物並非真人；動圖是把「起始」和「終點」兩張圖接起來循環播放，中間的過程請以文字步驟為準。肌肉圖的人體輪廓來自開源專案 <a href="https://github.com/HichamELBSI/react-native-body-highlighter" target="_blank" rel="noopener">react-native-body-highlighter</a>（MIT 授權，© 2022 ELABBASSI Hicham），上色為本站依各動作整理，標示的是主要出力的大肌群，並非完整解剖圖。</p>
+    <p>如果你是某張圖片或某支影片的權利人，認為這裡的使用不妥，或發現內容有誤，請用左下角的回報按鈕告訴我們，會盡快更正、下架或更換。</p>
+  </footer>
+  </div>
+</main>
+<div class="scrim" id="scrim"></div>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="modal-box move" id="m-box">
+    <button id="m-close" class="m-close" type="button" aria-label="關閉">×</button>
+    <div class="visual">
+      <figure class="anim"><img id="m-anim" alt=""><figcaption id="m-cap">起始 ⇄ 終點</figcaption></figure>
+      <div class="frames" role="group" aria-label="切換圖片"><button type="button" data-frame="gif" aria-pressed="true">播放動圖</button><button type="button" data-frame="0" aria-pressed="false">起始</button><button type="button" data-frame="1" aria-pressed="false">終點</button></div>
+    </div>
+    <div class="m-info">
+      <div class="m-tags" id="m-tags"></div>
+      <h2 id="m-title"></h2>
+      <p class="m-en" id="m-en"></p>
+      <div class="mmap">
+        <div class="mm-figs"><figure><div id="m-front"></div><figcaption>正面</figcaption></figure><figure><div id="m-back"></div><figcaption>背面</figcaption></figure></div>
+        <div class="mm-list">
+          <h3>訓練到的肌肉</h3>
+          <p><b><i></i>主要肌群</b><span id="m-pri"></span></p>
+          <p><b><i class="s"></i>輔助肌群</b><span id="m-sec"></span></p>
+        </div>
+      </div>
+      <ol class="m-steps" id="m-steps"></ol>
+      <dl class="m-facts">
+        <dt>做多少</dt><dd id="m-dose"></dd>
+      </dl>
+      <div class="m-prog"><div><b>太難的話（退階）</b><span id="m-easier"></span></div><div><b>太簡單的話（進階）</b><span id="m-harder"></span></div></div>
+      <p class="m-tip"><b>提醒　</b><span id="m-tip"></span></p>
+      <p class="m-avoid"><b>注意與禁忌　</b><span id="m-avoid"></span></p>
+      <p class="m-src">圖片為 AI 生成的示意圖，動圖只有起始與終點兩個姿勢，請以文字步驟為準。</p>
+      <div class="m-actions">
+        <button id="m-fav" class="btn" type="button"></button>
+        <a id="m-video" class="btn primary"></a>
+        <button id="m-copy" class="btn" type="button">複製動作說明</button>
+      </div>
+      <div class="m-nav">
+        <button id="m-prev" class="btn" type="button">← 上一個</button>
+        <span id="m-pos"></span>
+        <button id="m-next" class="btn" type="button">下一個 →</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="data.js?v=3"></script>
+<script src="moves-data.js?v=3"></script>
+<script src="body.js?v=3"></script>
+<script src="moves.js?v=3"></script>
+<script src="ui.js?v=3"></script>
+<script>document.getElementById('tab-v').textContent=(window.STRENGTH_VIDEOS||[]).length;document.getElementById('tab-m').textContent=(window.STRENGTH_MOVES||[]).length;</script>
+<script src="https://mattsue1003.github.io/oth-report-button/report.js" data-site="居家肌力訓練資料庫" defer></script>
+<script>
+window.addEventListener('load',function(){
+  (function shrink(n){
+    var host=document.querySelector('[data-oth-report]');
+    if(!host||!host.shadowRoot){if(n<20)setTimeout(function(){shrink(n+1)},300);return}
+    var s=document.createElement('style');
+    s.textContent='.fab{left:14px!important;right:auto!important;bottom:14px!important;width:34px!important;height:34px!important;min-width:0!important;padding:0!important;gap:0!important;justify-content:center!important;border-radius:50%!important;overflow:hidden!important;font-size:0!important;white-space:nowrap!important;opacity:.75}.fab svg{width:16px!important;height:16px!important;flex:none;margin:0!important}@media (hover:hover){.fab:hover{width:auto!important;padding:0 14px!important;gap:6px!important;font-size:13px!important;border-radius:99px!important;opacity:1}}';
+    host.shadowRoot.appendChild(s);
+  })(0);
+});
+</script>
+</body>
+</html>
