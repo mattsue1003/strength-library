@@ -16,7 +16,7 @@
     clearTimeout(toast.timer);
     toast.timer = setTimeout(function () { t.hidden = true; }, 2200);
   }
-  function mimg(id, k) { return 'img/' + encodeURIComponent(id) + (k === 'gif' ? '.gif' : '-' + k + '.jpg'); }
+  function mimg(id, k) { return 'img/' + encodeURIComponent(id) + (k === 'gif' ? '.gif' : '-' + k + '.jpg') + ((window.STRENGTH_IMGREV || {})[id] ? '?r=' + window.STRENGTH_IMGREV[id] : ''); }
   function vimg(v) { return 'https://i.ytimg.com/vi/' + v.id + '/' + (v.short ? 'hqdefault' : 'mqdefault') + '.jpg'; }
   function known(it) { return it.k === 'm' ? MOVES[it.id] : VIDEOS[it.id]; }
   function today() {
