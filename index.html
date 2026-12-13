@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=11">
+<link rel="stylesheet" href="app.css?v=12">
 </head>
 <body data-u="個" data-unit="個動作">
 <div class="nav">
@@ -36,7 +36,7 @@
   <div class="wrap bar-in">
     <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
       <input id="q" type="search" placeholder="搜尋：深蹲、股四頭肌、彈力帶、握力、防跌…" autocomplete="off" aria-label="搜尋動作"></label>
-    <button id="favOnly" class="toggle" type="button" aria-pressed="false" title="只看收藏"><i>★</i><span class="lbl">收藏</span><span id="favCount"></span></button>
+    <button id="favOnly" class="toggle" type="button" aria-pressed="false" title="只看我的最愛（按☆收藏的）"><i>★</i><span class="lbl">我的最愛</span><span id="favCount"></span></button>
     <button id="filterBtn" class="fbtn" type="button">篩選<b id="filterN"></b></button>
   </div>
 </div>
@@ -61,6 +61,11 @@
         <button id="copyFav" class="link" type="button" hidden>複製收藏的動作說明</button>
         <a class="link" href="#guide">怎麼排、做多少？</a>
       </span>
+    </div>
+    <div class="howto" id="howto" aria-label="按鈕說明">
+      <span><b class="hk plus">＋</b><span><strong>加入運動菜單</strong>：要傳給個案、家屬或學員的，點卡片右上角的＋</span></span>
+      <span><b class="hk">☆</b><span><strong>加入我的最愛</strong>：自己常用、想留著備用的，點☆收藏，不會傳出去</span></span>
+      <a class="howto-go" href="plan.html">挑好後到「運動菜單」調整劑量、產生連結</a>
     </div>
     <div class="active" id="active"></div>
 
@@ -163,12 +168,12 @@
 </div>
 <div id="toast" class="toast" hidden></div>
 
-<script src="data.js?v=11"></script>
-<script src="moves-data.js?v=11"></script>
-<script src="body.js?v=11"></script>
-<script src="moves.js?v=11"></script>
-<script src="ui.js?v=11"></script>
-<script src="rx.js?v=11"></script>
+<script src="data.js?v=12"></script>
+<script src="moves-data.js?v=12"></script>
+<script src="body.js?v=12"></script>
+<script src="moves.js?v=12"></script>
+<script src="ui.js?v=12"></script>
+<script src="rx.js?v=12"></script>
 <script>document.getElementById('tab-v').textContent=(window.STRENGTH_VIDEOS||[]).length;document.getElementById('tab-m').textContent=(window.STRENGTH_MOVES||[]).length;</script>
 <script src="https://mattsue1003.github.io/oth-report-button/report.js" data-site="居家肌力訓練資料庫" defer></script>
 <script>

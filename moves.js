@@ -102,7 +102,7 @@
     $('grid').innerHTML = html;
     $('empty').hidden = shown.length > 0;
     $('empty').textContent = state.favOnly && !Object.keys(favs).length
-      ? '還沒有收藏。點動作右上角的 ☆ 就能加入收藏。'
+      ? '還沒有收藏。點動作右上角的 ☆ 就能收藏到我的最愛；要傳給個案的請點 ＋ 加入運動菜單。'
       : '找不到符合的動作，換個關鍵字或清除篩選試試。';
     var filtered = state.q || state.favOnly || FACETS.some(function (F) { return selected(F.key).length; });
     $('count').textContent = filtered ? '符合 ' + shown.length + ' 個（共 ' + MOVES.length + ' 個）' : '全部 ' + MOVES.length + ' 個，依主要部位排列';

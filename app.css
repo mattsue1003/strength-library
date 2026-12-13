@@ -441,3 +441,12 @@ a{color:var(--accent-deep)}
   .rxfab,.addrx{display:none!important}
 }
 .tabs[hidden]{display:none}
+
+/* ── ＋／☆ 按鈕說明 ── */
+.howto{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:0 0 14px;padding:12px 16px;border-radius:16px;background:var(--soft);font-size:14.5px;line-height:1.5;color:var(--ink)}
+.howto>span{display:flex;align-items:center;gap:9px}
+.howto .hk{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.16);font:700 17px/1 var(--num)}
+.howto .hk.plus{background:var(--yellow);color:#fff}
+.howto-go{margin-left:auto;font-weight:700;white-space:nowrap}
+@media (max-width:720px){.howto{font-size:14px;padding:12px 14px}.howto-go{margin-left:0;white-space:normal}}
+@media print{.howto{display:none!important}}
