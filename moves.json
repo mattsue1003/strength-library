@@ -3905,5 +3905,992 @@
   "who": "woman",
   "left": "side view, standing upright with feet hip-width apart, arms straight down holding a large water jug with a handle in each hand in front of the thighs",
   "right": "side view, hinged forward at the hips with a flat straight back and knees slightly bent, hips pushed back, arms straight down holding the large water jugs at mid-shin height"
+ },
+ {
+  "id": "forward_lunge",
+  "zh": "扶椅前跨步蹲",
+  "en": "Supported Forward Lunge",
+  "parts": [
+   "大腿",
+   "臀部"
+  ],
+  "pose": "站姿",
+  "gear": "椅子",
+  "level": "中等",
+  "pri": [
+   "quadriceps",
+   "gluteal"
+  ],
+  "sec": [
+   "hamstring",
+   "calves",
+   "abs"
+  ],
+  "steps": [
+   "側身站在椅背旁，一手扶椅背，雙腳與髖同寬。",
+   "一腳往前跨一大步，兩膝一起彎，身體垂直往下，後腳腳跟離地。",
+   "前腳用力往後推，把腳收回原位，再換邊。"
+  ],
+  "dose": "每邊 6–10 下，做 1–3 組",
+  "easier": "步伐小一點、只蹲一點點；改做後跨步蹲（對膝蓋比較溫和）。",
+  "harder": "雙手不扶；手提水瓶。",
+  "tip": "前腳膝蓋對準腳尖、不要衝過腳尖太多；上半身保持直立。",
+  "avoid": "往前跨對膝蓋的壓力比後跨大，膝蓋會痛就改做後跨步蹲。",
+  "who": "woman",
+  "left": "side view, standing upright beside a sturdy wooden chair with one hand resting on its backrest, feet hip-width apart",
+  "right": "side view, one hand on the backrest of the same wooden chair, one leg stepped far forward with both knees bent in a lunge, front foot flat, back heel lifted and back knee hovering above the floor, torso upright"
+ },
+ {
+  "id": "seated_band_knee_extension",
+  "zh": "坐姿彈力帶伸膝",
+  "en": "Seated Band Knee Extension",
+  "parts": [
+   "大腿"
+  ],
+  "pose": "坐椅子",
+  "gear": "彈力帶",
+  "level": "中等",
+  "pri": [
+   "quadriceps"
+  ],
+  "sec": [
+   "tibialis"
+  ],
+  "steps": [
+   "彈力帶一端綁在椅子後腳，另一端套在同側腳踝前方；坐直，膝蓋彎 90 度，帶子微緊。",
+   "大腿貼著椅面，把小腿往前踢直，腳尖朝上。",
+   "停 1–2 秒，用 3 秒慢慢放下，做完一邊再換腳。"
+  ],
+  "dose": "每邊 10–15 下，做 1–3 組",
+  "easier": "不套帶子，做一般的坐姿伸膝。",
+  "harder": "換阻力大的帶子；伸直後停 5 秒。",
+  "tip": "伸到最直時大腿前側要有明顯收縮；身體不要往後倒。",
+  "avoid": "膝蓋前側疼痛時，只伸到不痛的角度。帶子要綁牢。",
+  "who": "man",
+  "left": "side view, sitting tall on a sturdy wooden chair with knees bent at ninety degrees and feet on the floor, a red resistance band running from the rear chair leg to the front of one ankle",
+  "right": "side view, sitting tall on the same wooden chair with that leg extended straight forward and toes up, the red resistance band stretched from the rear chair leg to the ankle"
+ },
+ {
+  "id": "standing_band_hip_flexion",
+  "zh": "扶椅彈力帶抬膝",
+  "en": "Standing Band Hip Flexion",
+  "parts": [
+   "大腿",
+   "核心"
+  ],
+  "pose": "站姿",
+  "gear": "彈力帶",
+  "level": "中等",
+  "pri": [
+   "quadriceps",
+   "abs"
+  ],
+  "sec": [
+   "gluteal",
+   "obliques"
+  ],
+  "also": "髂腰肌（髖屈肌）",
+  "steps": [
+   "彈力帶圈套在兩腳的腳掌中段，側身站在椅背旁、一手扶椅背，雙腳與髖同寬。",
+   "一腳膝蓋往上抬到髖部高度，把帶子拉開，站立腳站穩。",
+   "停 1 秒，慢慢放下，做完一邊再換腳。"
+  ],
+  "dose": "每邊 8–12 下，做 1–3 組",
+  "easier": "不套帶子做扶椅原地抬膝。",
+  "harder": "最高點停 3 秒；換阻力大的帶子。",
+  "tip": "身體不要往後仰；站立腳的屁股要夾緊。",
+  "avoid": "容易絆倒的人先在不套帶子的情況下練熟。",
+  "who": "man",
+  "left": "side view, standing upright beside a sturdy wooden chair with one hand on its backrest, feet hip-width apart, a red resistance band loop around the middle of both feet",
+  "right": "side view, one hand on the backrest of the same wooden chair, standing on one leg with the other knee lifted to hip height, the red resistance band loop stretched between the standing foot and the lifted foot"
+ },
+ {
+  "id": "wall_sit_towel_squeeze",
+  "zh": "靠牆半蹲夾毛巾",
+  "en": "Wall Sit with Towel Squeeze",
+  "parts": [
+   "大腿"
+  ],
+  "pose": "站姿",
+  "gear": "毛巾",
+  "level": "中等",
+  "pri": [
+   "quadriceps",
+   "adductors"
+  ],
+  "sec": [
+   "gluteal",
+   "abs"
+  ],
+  "steps": [
+   "背靠牆站好，雙腳往前踩約一個腳掌半的距離，兩膝之間夾一條捲起來的毛巾。",
+   "背貼著牆往下滑到膝蓋彎約 45–60 度，同時兩膝用力夾緊毛巾。",
+   "撐住並正常呼吸，時間到再貼牆慢慢站起來。"
+  ],
+  "dose": "每次停 10–30 秒，做 3–5 次",
+  "easier": "蹲淺一點；只停 5 秒。",
+  "harder": "蹲到大腿接近水平；延長到 45 秒。",
+  "tip": "膝蓋在腳踝正上方、不要超過腳尖；毛巾全程不能掉。",
+  "avoid": "不要憋氣，血壓高的人尤其注意。膝蓋會痛就蹲淺一點。",
+  "who": "woman",
+  "left": "side view, standing with her back flat against a plain wall, feet a step away from the wall, legs straight, a rolled white towel held between the knees, arms at her sides",
+  "right": "side view, in a wall sit with her back flat against the plain wall, knees bent to about sixty degrees and positioned above the ankles, the rolled white towel squeezed between the knees, arms at her sides"
+ },
+ {
+  "id": "prone_knee_curl",
+  "zh": "俯臥勾腿",
+  "en": "Prone Knee Curl",
+  "parts": [
+   "大腿"
+  ],
+  "pose": "地板",
+  "gear": "徒手",
+  "level": "入門",
+  "pri": [
+   "hamstring"
+  ],
+  "sec": [
+   "calves",
+   "gluteal"
+  ],
+  "steps": [
+   "趴在墊上，雙腳伸直，額頭靠在交疊的手背上。",
+   "一腳的腳跟慢慢往屁股方向勾，膝蓋彎到約 90 度以上。",
+   "用 3 秒慢慢放回，做完一邊再換腳。"
+  ],
+  "dose": "每邊 10–15 下，做 1–3 組",
+  "easier": "兩腳輪流、範圍小一點。",
+  "harder": "腳踝綁沙包或套彈力帶；兩腳一起勾。",
+  "tip": "大腿和骨盆貼著地，屁股不要翹起來。",
+  "avoid": "大腿後側容易抽筋就放慢、縮小範圍。趴著不舒服可改站姿後勾腿。",
+  "who": "woman",
+  "left": "side view, lying face down on a blue exercise mat with both legs straight, forehead resting on her folded hands",
+  "right": "side view, lying face down on the same blue mat with forehead resting on her folded hands, one knee bent past ninety degrees with that heel pulled toward the hip, the other leg straight on the mat"
+ },
+ {
+  "id": "seated_towel_leg_slide",
+  "zh": "坐姿毛巾滑腿",
+  "en": "Seated Towel Leg Slide",
+  "parts": [
+   "大腿"
+  ],
+  "pose": "坐椅子",
+  "gear": "毛巾",
+  "level": "入門",
+  "pri": [
+   "hamstring",
+   "quadriceps"
+  ],
+  "sec": [
+   "calves",
+   "tibialis"
+  ],
+  "steps": [
+   "坐在椅子前半段，一腳踩在摺好的毛巾上（地板要是光滑的），膝蓋彎 90 度。",
+   "腳掌壓著毛巾，慢慢把腳往前滑到膝蓋快伸直。",
+   "腳跟往下壓、用大腿後側把毛巾拉回來，做完一邊再換腳。"
+  ],
+  "dose": "每邊 10–15 下，做 1–3 組",
+  "easier": "腳不用力往下壓，輕輕滑。",
+  "harder": "拉回來時腳跟壓得更用力；用 3 秒拉回。",
+  "tip": "全程腳掌都要壓著毛巾；上半身坐直。",
+  "avoid": "只能在木地板或磁磚上做，並且是坐著，不要站在毛巾上。",
+  "who": "man",
+  "left": "side view, sitting on the front half of a sturdy wooden chair, one foot resting on a folded white towel on the floor with that knee bent at ninety degrees, the other foot flat on the floor",
+  "right": "side view, sitting on the front half of the same wooden chair, the foot on the folded white towel slid far forward so that leg is almost straight with the heel on the towel, the other foot flat on the floor"
+ },
+ {
+  "id": "squat_hold",
+  "zh": "扶椅深蹲停留",
+  "en": "Supported Squat Hold",
+  "parts": [
+   "大腿",
+   "臀部"
+  ],
+  "pose": "站姿",
+  "gear": "椅子",
+  "level": "中等",
+  "pri": [
+   "quadriceps",
+   "gluteal"
+  ],
+  "sec": [
+   "hamstring",
+   "abs",
+   "lower-back"
+  ],
+  "steps": [
+   "面向椅背站好，雙手扶椅背，雙腳與肩同寬。",
+   "屁股往後往下坐到大腿約 45 度（或自己做得到的深度）就停住。",
+   "撐住並正常呼吸，時間到再站起來。"
+  ],
+  "dose": "每次停 10–20 秒，做 3–5 次",
+  "easier": "蹲淺一點；只停 5 秒。",
+  "harder": "蹲到大腿接近水平；只用指尖扶。",
+  "tip": "膝蓋對準腳尖；重心在腳跟和腳掌中間。",
+  "avoid": "不要憋氣。膝蓋會痛就蹲淺一點。",
+  "who": "man",
+  "left": "side view, standing upright behind a sturdy wooden chair with both hands on its backrest, feet shoulder-width apart",
+  "right": "side view, holding a half squat behind the same wooden chair with both hands on its backrest, hips pushed back, thighs at about forty-five degrees, back straight, heels flat"
+ },
+ {
+  "id": "side_step_squat",
+  "zh": "側跨步接半蹲",
+  "en": "Side Step to Squat",
+  "parts": [
+   "大腿",
+   "臀部"
+  ],
+  "pose": "站姿",
+  "gear": "徒手",
+  "level": "中等",
+  "pri": [
+   "quadriceps",
+   "gluteal"
+  ],
+  "sec": [
+   "adductors",
+   "hamstring",
+   "calves"
+  ],
+  "steps": [
+   "雙腳併攏站直，雙手在胸前互握。",
+   "一腳往旁邊跨一大步，落地後兩腳一起往下半蹲。",
+   "站起來的同時把那隻腳收回併攏，再換另一邊。"
+  ],
+  "dose": "左右交替共 10–16 下，做 1–3 組",
+  "easier": "跨小步、蹲淺一點；旁邊放椅子扶。",
+  "harder": "蹲深一點；手抱一瓶水。",
+  "tip": "蹲的時候兩邊膝蓋都對準腳尖；胸口朝前。",
+  "avoid": "地板要止滑、周圍清空。平衡不好的人扶著流理台做。",
+  "who": "woman",
+  "left": "front view, standing upright with feet together, hands clasped in front of the chest",
+  "right": "front view, in a half squat with feet wider than shoulder-width after stepping one foot out to the side, knees bent and pointing over the toes, hips lowered, hands clasped in front of the chest"
+ },
+ {
+  "id": "single_leg_reach",
+  "zh": "單腳站前傾伸手",
+  "en": "Single-Leg Forward Reach",
+  "parts": [
+   "臀部",
+   "小腿腳踝"
+  ],
+  "pose": "站姿",
+  "gear": "椅子",
+  "level": "進階",
+  "pri": [
+   "gluteal",
+   "hamstring"
+  ],
+  "sec": [
+   "calves",
+   "lower-back",
+   "abs"
+  ],
+  "steps": [
+   "面向椅子的椅面站一步遠，重心移到一腳，另一腳腳尖輕點在後面。",
+   "站立腳膝蓋微彎，身體從髖部往前傾，一手往前伸去碰椅面，後腳自然離地往後抬。",
+   "屁股用力把身體拉回站直，做完一邊再換腳。"
+  ],
+  "dose": "每邊 6–10 下，做 1–3 組",
+  "easier": "後腳腳尖不離地；前傾小一點。",
+  "harder": "伸手去碰更低的地方（例如椅子腳）；手不碰東西。",
+  "tip": "背打直、骨盆保持水平不要翻開；動作放慢。",
+  "avoid": "這是比較進階的平衡動作，旁邊要有牆或桌子可以扶。腰痛時縮小前傾角度。",
+  "who": "woman",
+  "left": "side view, standing upright one step away from the front of a sturdy wooden chair, facing its seat, weight on one leg with the toes of the other foot lightly touching the floor behind",
+  "right": "side view, standing on one slightly bent leg and hinging forward at the hip with a straight back, one hand reaching forward to touch the seat of the same wooden chair, the other leg lifted straight back off the floor"
+ },
+ {
+  "id": "clock_toe_tap",
+  "zh": "單腳站時鐘點地",
+  "en": "Clock Toe Taps",
+  "parts": [
+   "臀部",
+   "小腿腳踝"
+  ],
+  "pose": "站姿",
+  "gear": "椅子",
+  "level": "中等",
+  "pri": [
+   "gluteal",
+   "calves"
+  ],
+  "sec": [
+   "quadriceps",
+   "tibialis",
+   "abs"
+  ],
+  "also": "臀中肌；屬於動態平衡訓練",
+  "steps": [
+   "側身站在椅背旁、一手扶椅背，想像自己站在時鐘中心，重心放在靠椅子的那隻腳，膝蓋微彎。",
+   "另一腳伸出去，用腳尖輕點正前方（12 點）再收回。",
+   "接著點正側邊（3 點）和正後方（6 點），每次都收回中心；做完一邊再換腳。"
+  ],
+  "dose": "每邊點 3 個方向算 1 回，做 4–6 回",
+  "easier": "每次點完都踩實休息；範圍小一點。",
+  "harder": "手不扶；點得更遠；站立腳蹲低一點。",
+  "tip": "點地的腳只是輕碰、不承重；站立腳的膝蓋對準腳尖。",
+  "avoid": "一定要有東西可扶。容易頭暈或常跌倒的人請家人在旁。",
+  "who": "man",
+  "left": "front view, standing beside a sturdy wooden chair with one hand on its backrest, weight on the leg nearer the chair with that knee slightly bent, the other foot beside it",
+  "right": "front view, standing beside the same wooden chair with one hand on its backrest, balancing on the slightly bent leg nearer the chair, the other leg reaching straight out to the side with its toes lightly touching the floor"
+ },
+ {
+  "id": "backward_walk",
+  "zh": "扶牆倒退走",
+  "en": "Supported Backward Walk",
+  "parts": [
+   "大腿",
+   "小腿腳踝"
+  ],
+  "pose": "站姿",
+  "gear": "牆面",
+  "level": "中等",
+  "pri": [
+   "quadriceps",
+   "calves"
+  ],
+  "sec": [
+   "gluteal",
+   "tibialis",
+   "hamstring"
+  ],
+  "also": "倒退走較多用到股四頭肌，也訓練平衡",
+  "steps": [
+   "沿著牆邊站好，一手輕扶牆，背對要走的方向，先確認後面沒有東西。",
+   "一腳往後跨一小步，腳尖先著地、再放下腳跟。",
+   "換另一腳，慢慢倒退走 8–10 步，再轉身走回來。"
+  ],
+  "dose": "每趟 8–10 步，來回 2–4 趟",
+  "easier": "步伐更小；兩手都扶（走廊或流理台邊）。",
+  "harder": "手不扶；步伐加大。",
+  "tip": "身體站直不要往前彎；偶爾回頭看一下後面。",
+  "avoid": "路線一定要先清空，沒有地毯邊、電線、門檻。容易跌倒的人要有人陪。",
+  "who": "woman",
+  "left": "side view, standing upright next to a plain wall with one hand lightly touching the wall, feet together, facing left",
+  "right": "side view, next to the same plain wall with one hand lightly touching it, still facing left while stepping backward to the right: one leg reaching back with its toes touching the floor behind, front foot flat"
+ },
+ {
+  "id": "wall_lean_heel_raise",
+  "zh": "扶牆前傾提踵",
+  "en": "Wall-Lean Heel Raise",
+  "parts": [
+   "小腿腳踝"
+  ],
+  "pose": "站姿",
+  "gear": "牆面",
+  "level": "中等",
+  "pri": [
+   "calves"
+  ],
+  "sec": [
+   "tibialis",
+   "gluteal"
+  ],
+  "steps": [
+   "面向牆壁站一大步遠，雙手撐牆與肩同高，身體從頭到腳跟斜斜成一直線，腳跟踩地。",
+   "保持身體一直線，把腳跟抬到最高。",
+   "停 1 秒，用 3 秒慢慢放下，感覺小腿被拉長。"
+  ],
+  "dose": "每組 10–15 下，做 1–3 組",
+  "easier": "站得離牆近一點。",
+  "harder": "單腳做；腳站得更遠。",
+  "tip": "身體像一塊木板，不要翹屁股；腳尖朝正前方。",
+  "avoid": "阿基里斯腱或足底筋膜疼痛時減少幅度。地板要止滑。",
+  "who": "man",
+  "left": "side view, standing a big step away from a plain wall, leaning forward with straight arms and both hands flat on the wall at shoulder height, body in a straight inclined line, heels flat on the floor",
+  "right": "side view, in the same inclined position with both hands flat on the plain wall, body in a straight line, both heels lifted high off the floor, balancing on the balls of the feet"
+ },
+ {
+  "id": "supine_heel_slide",
+  "zh": "仰臥腳跟滑動",
+  "en": "Supine Heel Slide",
+  "parts": [
+   "核心",
+   "大腿"
+  ],
+  "pose": "地板",
+  "gear": "徒手",
+  "level": "入門",
+  "pri": [
+   "abs"
+  ],
+  "sec": [
+   "hamstring",
+   "quadriceps",
+   "obliques"
+  ],
+  "also": "腹橫肌（深層核心）",
+  "steps": [
+   "仰躺屈膝，雙腳踩地，肚子輕輕收緊、讓腰貼近地面。",
+   "保持腰不拱起來，一腳的腳跟貼著地慢慢往前滑到腿伸直。",
+   "再把腳跟慢慢滑回來，換另一腳，左右交替。"
+  ],
+  "dose": "左右交替共 10–16 下，做 1–3 組",
+  "easier": "只滑一半。",
+  "harder": "腳跟離地 2 公分懸空滑；兩手舉向天花板。",
+  "tip": "重點是骨盆不動、腰不拱；穿襪子比較好滑。",
+  "avoid": "很適合腰痛或剛開始練核心的人，會痛就縮小範圍。",
+  "who": "woman",
+  "left": "side view, lying on her back on a blue exercise mat with both knees bent and both feet flat on the mat, arms at her sides",
+  "right": "side view, lying on her back on the same blue mat, one knee bent with its foot flat on the mat, the other leg slid out straight along the mat with its heel on the mat, arms at her sides"
+ },
+ {
+  "id": "bent_knee_fallout",
+  "zh": "仰臥屈膝外開",
+  "en": "Bent-Knee Fallout",
+  "parts": [
+   "核心"
+  ],
+  "pose": "地板",
+  "gear": "徒手",
+  "level": "入門",
+  "pri": [
+   "abs",
+   "obliques"
+  ],
+  "sec": [
+   "adductors",
+   "gluteal"
+  ],
+  "also": "腹橫肌、骨盆穩定肌群",
+  "steps": [
+   "仰躺屈膝，雙腳踩地與髖同寬，雙手放在骨盆兩側的骨頭上感覺它不動。",
+   "一邊膝蓋慢慢往外側倒下去，另一邊膝蓋和骨盆保持不動。",
+   "用 3 秒收回中間，換另一邊，左右交替。"
+  ],
+  "dose": "左右交替共 10–16 下，做 1–3 組",
+  "easier": "只倒一點點。",
+  "harder": "倒下去時另一腳離地 2 公分；兩膝套彈力帶。",
+  "tip": "骨盆像一碗水、不能倒向任何一邊；倒多遠不重要。",
+  "avoid": "髖關節置換術後請先問過醫師或治療師。",
+  "who": "man",
+  "left": "front view from above the knees, lying on his back on a blue exercise mat with both knees bent pointing up and feet flat on the mat, hands resting on the hips",
+  "right": "front view from above the knees, lying on his back on the same blue mat with feet flat, one knee kept pointing straight up and the other knee lowered outward toward the mat, hands resting on the hips"
+ },
+ {
+  "id": "band_standing_rotation",
+  "zh": "彈力帶站姿轉體",
+  "en": "Standing Band Rotation",
+  "parts": [
+   "核心"
+  ],
+  "pose": "站姿",
+  "gear": "彈力帶",
+  "level": "中等",
+  "pri": [
+   "obliques",
+   "abs"
+  ],
+  "sec": [
+   "gluteal",
+   "deltoids"
+  ],
+  "steps": [
+   "彈力帶綁在身體側邊穩固的地方（例如門把），側身站好，雙手握住帶子、手臂往前伸直，身體朝向固定點那一側。",
+   "手臂保持伸直，用腰把上半身轉向另一側，把帶子拉過身體前方。",
+   "用 3 秒慢慢轉回來，做完一邊再轉身換邊。"
+  ],
+  "dose": "每邊 8–12 下，做 1–3 組",
+  "easier": "站近一點；轉的範圍小一點。",
+  "harder": "站遠一點；轉到底停 2 秒。",
+  "tip": "是軀幹在轉，不是手臂在拉；後腳腳跟可以跟著轉，保護膝蓋。",
+  "avoid": "脊椎壓迫性骨折、嚴重骨質疏鬆的人不要做轉體動作。固定點要牢固。",
+  "who": "woman",
+  "left": "front view, standing with feet shoulder-width apart, torso turned toward the left edge of the picture, both arms straight holding the end of a red resistance band that stretches horizontally to a door handle at the left edge of the picture",
+  "right": "front view, standing with feet shoulder-width apart, torso rotated toward the right edge of the picture, both straight arms pulled across to the right holding the end of the red resistance band that stretches horizontally across the body to the door handle at the left edge"
+ },
+ {
+  "id": "bottle_halo",
+  "zh": "水瓶繞頭",
+  "en": "Halo with Water Bottle",
+  "parts": [
+   "胸肩",
+   "核心"
+  ],
+  "pose": "站姿",
+  "gear": "水瓶",
+  "level": "中等",
+  "pri": [
+   "deltoids",
+   "abs"
+  ],
+  "sec": [
+   "trapezius",
+   "triceps",
+   "obliques"
+  ],
+  "steps": [
+   "雙腳與肩同寬站穩，雙手握一瓶水舉在胸前，手肘彎曲。",
+   "讓水瓶貼近頭部，從臉前繞到一側耳朵、再到後腦勺。",
+   "繼續繞回胸前為一圈；做完一個方向再反方向。"
+  ],
+  "dose": "每個方向 5–8 圈，做 1–3 組",
+  "easier": "坐著做；只繞半圈。",
+  "harder": "換大瓶；繞得更慢。",
+  "tip": "頭和身體不動，只有手在繞；肚子收緊、肋骨不要外翻。",
+  "avoid": "肩膀舉高會痛、或容易頭暈的人先跳過這個動作。",
+  "who": "man",
+  "left": "front view, standing with feet shoulder-width apart, both hands holding one water bottle in front of the chest with elbows bent",
+  "right": "front view, standing with feet shoulder-width apart, both hands holding the water bottle behind the head with both elbows bent and pointing up beside the ears"
+ },
+ {
+  "id": "bottle_march_carry",
+  "zh": "提瓶原地踏步",
+  "en": "Marching Farmer Hold",
+  "parts": [
+   "核心",
+   "手臂握力"
+  ],
+  "pose": "站姿",
+  "gear": "水瓶",
+  "level": "中等",
+  "pri": [
+   "abs",
+   "forearm",
+   "quadriceps"
+  ],
+  "sec": [
+   "gluteal",
+   "trapezius",
+   "obliques"
+  ],
+  "steps": [
+   "雙腳與髖同寬站直，雙手各提一大瓶水垂在身體兩側，肩膀放低。",
+   "一腳膝蓋慢慢抬到髖部高度，身體不要歪。",
+   "放下後換另一腳，原地慢慢踏步。"
+  ],
+  "dose": "左右交替共 16–24 步，做 1–3 組",
+  "easier": "換小瓶水；膝蓋抬低一點。",
+  "harder": "只用一手提（身體更要抗歪）；每一步停 2 秒。",
+  "tip": "身體像一根柱子，不要左右晃；手臂自然伸直。",
+  "avoid": "握不住之前就放下。旁邊最好有牆或桌子。",
+  "who": "woman",
+  "left": "front view, standing upright with feet hip-width apart, arms straight at her sides holding a large water jug with a handle in each hand",
+  "right": "front view, standing upright on one leg with the other knee lifted to hip height, arms straight at her sides holding a large water jug with a handle in each hand, torso upright"
+ },
+ {
+  "id": "quadruped_arm_reach",
+  "zh": "四足單手前伸",
+  "en": "Quadruped Arm Reach",
+  "parts": [
+   "核心",
+   "背部"
+  ],
+  "pose": "地板",
+  "gear": "徒手",
+  "level": "入門",
+  "pri": [
+   "abs",
+   "upper-back"
+  ],
+  "sec": [
+   "deltoids",
+   "lower-back",
+   "obliques"
+  ],
+  "steps": [
+   "四足跪在墊上，手在肩膀正下方、膝蓋在髖部正下方，背打平。",
+   "肚子收緊，一手慢慢往前伸到與肩同高，身體不要歪。",
+   "停 2 秒放回，換另一手，左右交替。"
+  ],
+  "dose": "左右交替共 10–16 下，做 1–3 組",
+  "easier": "手只離地一點點。",
+  "harder": "改成對側手腳同時伸（鳥狗式）。",
+  "tip": "重心不要偏向一邊；背上像放了一杯水。",
+  "avoid": "手腕會痛可以握拳撐地；膝蓋下墊厚一點。",
+  "who": "man",
+  "left": "side view, on all fours on a blue exercise mat with hands under the shoulders and knees under the hips, back flat",
+  "right": "side view, on all fours on the same blue mat with knees under the hips and back flat, one arm reaching straight forward at shoulder height, the other hand on the mat"
+ },
+ {
+  "id": "bottle_two_arm_row",
+  "zh": "雙手俯身划船",
+  "en": "Two-Arm Bent-Over Row",
+  "parts": [
+   "背部",
+   "手臂握力"
+  ],
+  "pose": "站姿",
+  "gear": "水瓶",
+  "level": "中等",
+  "pri": [
+   "upper-back",
+   "trapezius"
+  ],
+  "sec": [
+   "biceps",
+   "lower-back",
+   "forearm",
+   "hamstring"
+  ],
+  "steps": [
+   "雙腳與髖同寬，雙手各握一瓶水；膝蓋微彎，屁股往後推，上半身前傾約 45 度、背打直，手臂自然垂下。",
+   "手肘貼著身體往後上方拉，把水瓶拉到腰側，肩胛骨往中間夾。",
+   "停 1 秒，用 3 秒慢慢放下。"
+  ],
+  "dose": "每組 10–15 下，做 1–3 組",
+  "easier": "一手扶椅子做單手划船。",
+  "harder": "換大瓶；拉到頂停 3 秒。",
+  "tip": "全程背是平的；脖子放長、眼睛看斜前方地板。",
+  "avoid": "腰痛時改做扶椅單手划船或坐姿彈力帶划船。",
+  "who": "man",
+  "left": "side view, standing hinged forward at the hips about forty-five degrees with a flat back and knees slightly bent, arms hanging straight down holding a water bottle in each hand",
+  "right": "side view, in the same hinged position with a flat back, both elbows pulled up and back close to the ribs so the water bottles are beside the waist"
+ },
+ {
+  "id": "prone_t_raise",
+  "zh": "俯臥 T 字抬手",
+  "en": "Prone T Raise",
+  "parts": [
+   "背部",
+   "胸肩"
+  ],
+  "pose": "地板",
+  "gear": "徒手",
+  "level": "中等",
+  "pri": [
+   "upper-back",
+   "trapezius"
+  ],
+  "sec": [
+   "deltoids",
+   "lower-back"
+  ],
+  "also": "中斜方肌、菱形肌",
+  "steps": [
+   "趴在墊上，額頭輕靠地面，雙手往兩側打開成 T 字，大拇指朝上。",
+   "把兩手抬離地面約 5–10 公分，肩胛骨往中間夾。",
+   "停 2 秒，慢慢放下。"
+  ],
+  "dose": "每組 8–12 下，做 1–3 組",
+  "easier": "一次抬一手；改坐姿做「坐姿夾背」。",
+  "harder": "手握小瓶水；停 5 秒。",
+  "tip": "脖子放長不要仰頭；肩膀不要聳起來。",
+  "avoid": "肚子下可以墊毛巾。肩膀後側疼痛時縮小幅度。",
+  "who": "woman",
+  "left": "front three-quarter view from above, lying face down on a blue exercise mat with forehead near the mat, both arms stretched straight out to the sides forming a T shape and resting on the floor, thumbs up",
+  "right": "front three-quarter view from above, lying face down on the same blue mat, both straight arms in a T shape lifted clearly off the floor with shoulder blades squeezed together, chest slightly lifted"
+ },
+ {
+  "id": "seated_good_morning",
+  "zh": "坐姿前傾挺背",
+  "en": "Seated Good Morning",
+  "parts": [
+   "背部",
+   "臀部"
+  ],
+  "pose": "坐椅子",
+  "gear": "徒手",
+  "level": "入門",
+  "pri": [
+   "lower-back"
+  ],
+  "sec": [
+   "gluteal",
+   "hamstring",
+   "abs"
+  ],
+  "also": "豎脊肌",
+  "steps": [
+   "坐在椅子前半段，雙腳踩地比肩略寬，雙手交叉放在胸前，背挺直。",
+   "背保持挺直，從髖部把上半身往前傾約 45 度。",
+   "用腰背和臀部的力量慢慢坐直回來。"
+  ],
+  "dose": "每組 10–15 下，做 1–3 組",
+  "easier": "雙手放大腿上輔助；前傾小一點。",
+  "harder": "雙手抱一瓶水在胸前；回來用 3 秒。",
+  "tip": "是從髖部折、不是駝背；胸口一直朝前。",
+  "avoid": "骨質疏鬆的人特別要保持背打直、不可彎腰駝背。腰痛加劇就停。",
+  "who": "woman",
+  "left": "side view, sitting tall on the front half of a sturdy wooden chair with feet flat and slightly wider than the shoulders, arms crossed over the chest, back straight and upright",
+  "right": "side view, sitting on the front half of the same wooden chair with arms crossed over the chest, torso hinged forward about forty-five degrees from the hips with a perfectly straight flat back"
+ },
+ {
+  "id": "band_straight_arm_pulldown",
+  "zh": "彈力帶直臂下壓",
+  "en": "Band Straight-Arm Pulldown",
+  "parts": [
+   "背部"
+  ],
+  "pose": "站姿",
+  "gear": "彈力帶",
+  "level": "中等",
+  "pri": [
+   "upper-back"
+  ],
+  "sec": [
+   "triceps",
+   "abs",
+   "deltoids"
+  ],
+  "also": "背闊肌",
+  "steps": [
+   "彈力帶中段掛在關好的門的上緣（或高處穩固的地方），面向門站一步遠，雙手各握一端、手臂往前上方伸直。",
+   "手臂保持伸直，把雙手往下往後壓到大腿兩側。",
+   "停 1 秒，用 3 秒慢慢回到前上方。"
+  ],
+  "dose": "每組 10–15 下，做 1–3 組",
+  "easier": "站近一點；只壓到腰的高度。",
+  "harder": "站遠一點；壓到底停 3 秒。",
+  "tip": "肩膀先往下沉再壓；身體微微前傾、肚子收緊，不要用腰甩。",
+  "avoid": "門一定要關好鎖上，從門關上後不會被拉開的那一側拉。",
+  "who": "man",
+  "left": "side view, standing one step away from a closed door, facing it, both arms straight reaching forward and up holding the ends of a red resistance band that is hooked over the top edge of the door",
+  "right": "side view, standing in the same spot facing the closed door, both straight arms pressed down beside the thighs holding the ends of the stretched red resistance band that is hooked over the top edge of the door"
+ },
+ {
+  "id": "band_lateral_raise",
+  "zh": "踩帶側平舉",
+  "en": "Band Lateral Raise",
+  "parts": [
+   "胸肩"
+  ],
+  "pose": "站姿",
+  "gear": "彈力帶",
+  "level": "中等",
+  "pri": [
+   "deltoids"
+  ],
+  "sec": [
+   "trapezius"
+  ],
+  "steps": [
+   "雙腳併攏踩住彈力帶中段，雙手各握一端垂在身體兩側，手肘微彎。",
+   "雙手往兩側抬到肩膀高度，像把手肘往外撐開。",
+   "停 1 秒，用 3 秒慢慢放下。"
+  ],
+  "dose": "每組 10–15 下，做 1–3 組",
+  "easier": "單腳踩帶子（帶子較鬆）；一次舉一手。",
+  "harder": "雙腳踩寬；握短一點。",
+  "tip": "肩膀放低不要聳肩；舉到肩膀高就好。",
+  "avoid": "肩膀舉高會痛的人，只舉到不痛的高度。帶子踩在腳掌中段。",
+  "who": "woman",
+  "left": "front view, standing with feet together on the middle of one long flat red resistance band that is an open strip with two free ends (not a closed loop), arms hanging at her sides with each hand gripping one free end of the band",
+  "right": "front view, standing in the same spot on the middle of the red band, both arms raised straight out to the sides at shoulder height, each hand gripping one free end, the two band segments running diagonally from the feet up to the hands, nothing between the two hands"
+ },
+ {
+  "id": "bottle_squeeze_press",
+  "zh": "夾瓶前推",
+  "en": "Squeeze Press with Water Bottle",
+  "parts": [
+   "胸肩"
+  ],
+  "pose": "坐椅子",
+  "gear": "水瓶",
+  "level": "入門",
+  "pri": [
+   "chest"
+  ],
+  "sec": [
+   "deltoids",
+   "triceps"
+  ],
+  "steps": [
+   "坐直，雙手掌心相對夾住一瓶水放在胸口前，手肘往兩側打開。",
+   "雙手持續用力往內夾，同時把水瓶往正前方推到手臂伸直。",
+   "保持夾緊，慢慢收回胸口。"
+  ],
+  "dose": "每組 10–15 下，做 1–3 組",
+  "easier": "不拿水瓶，改做合掌互推。",
+  "harder": "換大瓶；推出去後停 3 秒。",
+  "tip": "重點是全程「夾」的力量不放鬆；肩膀放低。",
+  "avoid": "用力時不要憋氣。",
+  "who": "man",
+  "left": "front three-quarter view, sitting tall on a sturdy wooden chair, both palms pressing one water bottle between them in front of the chest, elbows out to the sides",
+  "right": "front three-quarter view, sitting tall on the same wooden chair, both arms pushed straight forward at chest height with both palms still pressing the water bottle between them"
+ },
+ {
+  "id": "wall_scapular_pushup",
+  "zh": "靠牆肩胛前推",
+  "en": "Wall Scapular Push-Up",
+  "parts": [
+   "胸肩",
+   "背部"
+  ],
+  "pose": "站姿",
+  "gear": "牆面",
+  "level": "入門",
+  "pri": [
+   "chest"
+  ],
+  "sec": [
+   "trapezius",
+   "deltoids",
+   "upper-back"
+  ],
+  "also": "前鋸肌（穩定肩胛骨）",
+  "steps": [
+   "面向牆壁站一步遠，雙手撐牆與肩同高，手臂伸直，身體成一直線。",
+   "手肘保持伸直不彎，讓胸口往牆的方向沉下去，兩邊肩胛骨往中間靠攏。",
+   "再把牆用力推開，讓上背微微拱起、肩胛骨往兩側滑開。"
+  ],
+  "dose": "每組 10–15 下，做 1–3 組",
+  "easier": "站得離牆近一點。",
+  "harder": "腳站遠一點；改成撐在桌緣。",
+  "tip": "手肘全程不彎，只有肩胛骨在動；幅度很小是正常的。",
+  "avoid": "很適合肩膀不穩或做伏地挺身肩膀會卡的人當暖身。",
+  "who": "woman",
+  "left": "side view, leaning on a plain wall with straight arms and both hands flat on the wall at shoulder height, body in a straight inclined line, chest sunk slightly toward the wall with the shoulder blades pinched together",
+  "right": "side view, in the same position with straight arms and both hands flat on the plain wall, the upper back pushed away from the wall and slightly rounded with the shoulder blades spread apart"
+ },
+ {
+  "id": "band_internal_rotation",
+  "zh": "彈力帶肩內旋",
+  "en": "Band Shoulder Internal Rotation",
+  "parts": [
+   "胸肩"
+  ],
+  "pose": "站姿",
+  "gear": "彈力帶",
+  "level": "入門",
+  "pri": [
+   "deltoids"
+  ],
+  "sec": [
+   "chest"
+  ],
+  "also": "肩胛下肌（旋轉肌袖）",
+  "steps": [
+   "彈力帶綁在身體側邊與手肘同高的穩固處，靠近固定點的那隻手握住帶子，手肘彎 90 度夾在腰側，前臂朝外。",
+   "手肘貼著身體不動，把前臂往肚子方向轉進來。",
+   "用 3 秒慢慢轉回去，做完一邊再換手。"
+  ],
+  "dose": "每邊 10–15 下，做 1–3 組",
+  "easier": "站近一點。",
+  "harder": "站遠一點；轉到底停 2 秒。",
+  "tip": "手肘和身體之間可以夾一條小毛巾，確保手肘不離開身體。",
+  "avoid": "用輕的帶子就好，這是練肩膀深層的小肌肉。",
+  "who": "man",
+  "left": "front view, standing upright, the arm nearest the left edge of the picture bent at ninety degrees with its elbow tucked at the waist and forearm pointing out to the side, hand holding a red resistance band that stretches horizontally to a door handle at the left edge of the picture",
+  "right": "front view, standing upright, the same elbow still tucked at the waist and bent at ninety degrees, forearm rotated inward across the belly, hand holding the red resistance band that stretches horizontally to the door handle at the left edge of the picture"
+ },
+ {
+  "id": "bottle_concentration_curl",
+  "zh": "坐姿單手集中彎舉",
+  "en": "Seated Concentration Curl",
+  "parts": [
+   "手臂握力"
+  ],
+  "pose": "坐椅子",
+  "gear": "水瓶",
+  "level": "入門",
+  "pri": [
+   "biceps"
+  ],
+  "sec": [
+   "forearm"
+  ],
+  "steps": [
+   "坐在椅子前半段，雙腳打開；一手握水瓶，上臂後側靠在同側大腿內側，手臂自然垂下，另一手放在另一邊大腿上。",
+   "上臂靠著大腿不動，把水瓶彎舉到肩膀前。",
+   "停 1 秒，用 3 秒慢慢放下，做完一邊再換手。"
+  ],
+  "dose": "每邊 10–15 下，做 1–3 組",
+  "easier": "換小瓶水。",
+  "harder": "換大瓶；放下用 4 秒。",
+  "tip": "上臂有大腿擋著就不會偷用身體的力；手腕打直。",
+  "avoid": "手肘內側疼痛時減輕重量。背不要過度駝。",
+  "who": "man",
+  "left": "front three-quarter view, sitting on the front half of a sturdy wooden chair with feet wide apart, leaning slightly forward, one arm hanging straight down between the legs holding a water bottle with the back of the upper arm braced against the inner thigh, the other hand on the other thigh",
+  "right": "front three-quarter view, sitting on the front half of the same wooden chair with feet wide apart, the upper arm still braced against the inner thigh and that elbow fully bent so the water bottle is in front of the shoulder, the other hand on the other thigh"
+ },
+ {
+  "id": "floor_triceps_extension",
+  "zh": "仰臥水瓶臂伸展",
+  "en": "Lying Triceps Extension",
+  "parts": [
+   "手臂握力"
+  ],
+  "pose": "地板",
+  "gear": "水瓶",
+  "level": "中等",
+  "pri": [
+   "triceps"
+  ],
+  "sec": [
+   "forearm",
+   "deltoids"
+  ],
+  "steps": [
+   "仰躺屈膝，雙手一起握住一瓶水，手臂伸直舉在胸口正上方。",
+   "上臂不動、手肘朝天花板，彎手肘讓水瓶慢慢降到額頭上方。",
+   "把手臂伸直回到正上方。"
+  ],
+  "dose": "每組 10–15 下，做 1–3 組",
+  "easier": "換小瓶水；範圍小一點。",
+  "harder": "換大瓶；放下用 4 秒。",
+  "tip": "只有手肘在動；手肘不要往外張。",
+  "avoid": "水瓶要握牢、瓶蓋鎖緊，動作一定要慢，避免打到臉。",
+  "who": "woman",
+  "left": "side view, lying on her back on a blue exercise mat with knees bent and feet flat, both arms straight up above the chest holding one water bottle with both hands",
+  "right": "side view, lying on her back on the same blue mat with knees bent and feet flat, upper arms still vertical and elbows bent so that both hands holding the water bottle are lowered just above the forehead"
+ },
+ {
+  "id": "bottle_reverse_curl",
+  "zh": "水瓶反握彎舉",
+  "en": "Reverse Curl with Water Bottles",
+  "parts": [
+   "手臂握力"
+  ],
+  "pose": "站姿",
+  "gear": "水瓶",
+  "level": "入門",
+  "pri": [
+   "forearm",
+   "biceps"
+  ],
+  "sec": [
+   "deltoids"
+  ],
+  "also": "肱橈肌、手腕伸肌群",
+  "steps": [
+   "站直，雙手各握一瓶水垂在大腿前，掌心朝向身體（手背朝前）。",
+   "上臂貼著身體，保持手背朝上，把水瓶彎舉到胸口高度。",
+   "停 1 秒，用 3 秒慢慢放下。"
+  ],
+  "dose": "每組 10–15 下，做 1–3 組",
+  "easier": "坐著做；換小瓶水。",
+  "harder": "換大瓶；放下用 4 秒。",
+  "tip": "手腕打直、不要往下垂；手肘固定在腰側。",
+  "avoid": "手肘外側（網球肘）疼痛時先減輕重量或跳過。",
+  "who": "woman",
+  "left": "side view, standing upright with arms hanging straight down in front of the thighs, a water bottle held horizontally in each hand with the backs of the hands facing forward",
+  "right": "side view, standing upright with upper arms against the ribs and both elbows bent so the forearms are raised to chest height, the water bottles held horizontally with the backs of the hands facing up"
+ },
+ {
+  "id": "step_up_knee_drive",
+  "zh": "登階抬膝",
+  "en": "Step-Up with Knee Drive",
+  "parts": [
+   "全身",
+   "大腿"
+  ],
+  "pose": "站姿",
+  "gear": "台階",
+  "level": "進階",
+  "pri": [
+   "quadriceps",
+   "gluteal"
+  ],
+  "sec": [
+   "abs",
+   "calves",
+   "hamstring"
+  ],
+  "steps": [
+   "面向矮台階站好，一手扶扶手，一腳整個踩上台階。",
+   "台階上的腳用力站直，同時另一腳的膝蓋順勢往上抬到髖部高度。",
+   "抬起的腳慢慢往後放回地面，做完一邊再換腳。"
+  ],
+  "dose": "每邊 6–10 下，做 1–3 組",
+  "easier": "不抬膝，做一般的登階。",
+  "harder": "最高點停 2 秒；手不扶。",
+  "tip": "站直後再抬膝，不要用衝的；台階上的膝蓋對準腳尖。",
+  "avoid": "一定要有扶手；台階要止滑、夠寬。平衡不好的人先練一般登階。",
+  "who": "man",
+  "left": "side view, standing in front of a low wooden step with one foot placed flat on top of the step and the other foot on the floor behind, one hand holding a wall handrail",
+  "right": "side view, standing upright on top of the low wooden step on one straight leg, the other knee lifted up to hip height in front, one hand holding the wall handrail"
  }
 ]
