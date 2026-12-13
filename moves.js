@@ -183,7 +183,7 @@
     $('m-avoid').textContent = m.avoid;
     $('m-tags').innerHTML = '<span class="tag k">' + esc(m.pose) + '</span><span class="tag lv" data-lv="' + esc(m.level) + '">' + esc(m.level) + '</span>' +
       m.parts.concat([m.gear]).map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('');
-    $('m-video').href = 'index.html?part=' + encodeURIComponent(m.parts[0]);
+    $('m-video').href = 'videos.html?part=' + encodeURIComponent(m.parts[0]);
     $('m-video').textContent = '看「' + m.parts[0] + '」的影片';
     $('m-pos').textContent = (i + 1) + ' / ' + shown.length;
     $('m-prev').disabled = i === 0;

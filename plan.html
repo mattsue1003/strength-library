@@ -10,13 +10,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=6">
+<link rel="stylesheet" href="app.css?v=8">
 </head>
 <body data-plan>
 <div class="nav">
   <div class="wrap top">
     <span class="brand" aria-label="肌力訓練資料庫"><i>肌</i><i>力</i><i>訓</i><i>練</i><i>資</i><i>料</i><i>庫</i></span>
-    <nav class="tabs" aria-label="資料庫" id="p-tabs"><a href="index.html">影片庫</a><a href="moves.html">動作圖鑑</a></nav>
+    <nav class="tabs" aria-label="資料庫" id="p-tabs"><a href="index.html">動作圖鑑</a><a href="videos.html">影片庫</a></nav>
   </div>
 </div>
 
@@ -47,8 +47,8 @@
       <p>菜單還是空的。到動作圖鑑或影片庫，點卡片右上角的「＋」就能加進來。</p>
     </div>
     <div class="p-add">
-      <a class="btn primary" href="moves.html">＋ 從動作圖鑑挑</a>
-      <a class="btn" href="index.html">＋ 從影片庫挑</a>
+      <a class="btn primary" href="index.html">＋ 從動作圖鑑挑</a>
+      <a class="btn" href="videos.html">＋ 從影片庫挑</a>
       <button class="btn danger" id="e-clear" type="button" hidden>清空菜單</button>
     </div>
   </section>
@@ -87,23 +87,23 @@
   <footer class="foot">
     <p><strong>請注意：</strong>這是一般性的運動建議，不能取代醫師或治療師的診斷與治療。運動時旁邊要有穩固的椅子或牆可以扶；出現胸悶、頭暈、喘不過氣或關節劇痛，請立刻停下來休息，並告訴提供這份菜單的人。</p>
     <p>動作示意圖是用 Google Gemini 生成的 AI 插畫，動圖只有起始與終點兩個姿勢，請以文字步驟為準。影片內容屬於各 YouTube 頻道。</p>
-    <p><a href="moves.html">居家肌力訓練資料庫</a>　·　<a href="plan.html">我也要排一份菜單</a></p>
+    <p><a href="index.html">居家肌力訓練資料庫</a>　·　<a href="plan.html">我也要排一份菜單</a></p>
   </footer>
 </main>
 
 <main class="wrap plan" id="bad" hidden>
   <header class="p-head">
     <h1>這個連結打不開</h1>
-    <p class="p-lead">連結可能在複製時被截斷了。請對方再傳一次完整的連結，或是到<a href="moves.html">動作圖鑑</a>自己看看。</p>
+    <p class="p-lead">連結可能在複製時被截斷了。請對方再傳一次完整的連結，或是到<a href="index.html">動作圖鑑</a>自己看看。</p>
   </header>
 </main>
 
 <div id="toast" class="toast" hidden></div>
 
-<script src="data.js?v=6"></script>
-<script src="moves-data.js?v=6"></script>
-<script src="rx.js?v=6"></script>
-<script src="plan.js?v=6"></script>
+<script src="data.js?v=8"></script>
+<script src="moves-data.js?v=8"></script>
+<script src="rx.js?v=8"></script>
+<script src="plan.js?v=8"></script>
 <script src="https://mattsue1003.github.io/oth-report-button/report.js" data-site="居家肌力訓練資料庫" defer></script>
 <script>
 window.addEventListener('load',function(){
