@@ -67,7 +67,7 @@
     var fav = !!favs[m.id];
     return '<article class="card">' +
       '<button type="button" class="star" data-fav="' + esc(m.id) + '" aria-pressed="' + fav + '" aria-label="' +
-        (fav ? '取消收藏' : '加入收藏') + '">' + (fav ? '★' : '☆') + '</button>' +
+        (fav ? '從我的最愛移除' : '加入我的最愛') + '">' + (fav ? '★' : '☆') + '</button>' +
       '<button type="button" class="addrx" data-rx="m:' + esc(m.id) + '" aria-pressed="false" aria-label="加入運動菜單">＋</button>' +
       '<button type="button" class="cardbtn" data-open="' + i + '" data-mid="' + esc(m.id) + '">' +
         '<div class="thumb"><img loading="lazy" alt="" src="' + img(m, 2) + '" data-still="' + img(m, 2) + '" data-gif="' + img(m, 'gif') + '">' +
@@ -102,7 +102,7 @@
     $('grid').innerHTML = html;
     $('empty').hidden = shown.length > 0;
     $('empty').textContent = state.favOnly && !Object.keys(favs).length
-      ? '還沒有收藏。點動作右上角的 ☆ 就能收藏到我的最愛；要傳給個案的請點 ＋ 加入運動菜單。'
+      ? '我的最愛還是空的。點動作右上角的 ☆ 就能收藏到我的最愛；要傳給個案的請點 ＋ 加入運動菜單。'
       : '找不到符合的動作，換個關鍵字或清除篩選試試。';
     var filtered = state.q || state.favOnly || FACETS.some(function (F) { return selected(F.key).length; });
     $('count').textContent = filtered ? '符合 ' + shown.length + ' 個（共 ' + MOVES.length + ' 個）' : '全部 ' + MOVES.length + ' 個，依主要部位排列';
@@ -199,7 +199,7 @@
   function syncModalFav() {
     var m = shown[current];
     if (!m) return;
-    $('m-fav').textContent = favs[m.id] ? '★ 已收藏' : '☆ 收藏';
+    $('m-fav').textContent = favs[m.id] ? '★ 已在我的最愛' : '☆ 加入我的最愛';
     $('m-fav').setAttribute('aria-pressed', !!favs[m.id]);
   }
   function closeModal() {
@@ -242,7 +242,7 @@
       if (state.favOnly) { render(); return; }
       var on = !!favs[s.dataset.fav];
       s.setAttribute('aria-pressed', on);
-      s.setAttribute('aria-label', on ? '取消收藏' : '加入收藏');
+      s.setAttribute('aria-label', on ? '從我的最愛移除' : '加入我的最愛');
       s.textContent = on ? '★' : '☆';
       var n = Object.keys(favs).length;
       $('favCount').textContent = n ? '(' + n + ')' : '';

@@ -98,11 +98,33 @@
     plan.i = plan.i.filter(known);
     ['t', 'to', 'by', 'f', 'n'].forEach(function (k) {
       var el = $('e-' + k);
-      el.value = plan[k] || '';
-      el.addEventListener('input', function () { plan[k] = el.value; RX.save(plan); share(); });
+      el.addEventListener('input', function () { plan[k] = el.value; RX.save(plan); share(); renderLib(); });
     });
     $('edit').hidden = false;
-    renderItems();
+    fill();
+    $('e-save').addEventListener('click', function () { RX.keep(false); fill(); toast('已存檔：「' + RX.label(plan) + '」，之後的修改會自動存'); });
+    $('e-saveas').addEventListener('click', function () {
+      RX.keep(true); fill();
+      toast('已另存成新的一份，請改「給誰」');
+      $('e-to').focus(); $('e-to').select();
+    });
+    $('e-new').addEventListener('click', clearAll);
+    $('e-saved').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-lib]');
+      if (!b) return;
+      var id = b.closest('li').getAttribute('data-id'), act = b.getAttribute('data-lib');
+      var it = RX.lib().filter(function (x) { return x.id === id; })[0];
+      if (!it) { renderLib(); return; }
+      if (act === 'del') {
+        if (!confirm('要刪除「' + RX.label(it.p) + '」這份存檔嗎？刪掉就找不回來了。')) return;
+        RX.drop(id); fill(); toast('已刪除存檔');
+        return;
+      }
+      if (!plan.sid && RX.filled(plan) && !confirm('目前這份菜單還沒存檔，開啟別份會把它蓋掉。要繼續嗎？')) return;
+      RX.open(id);
+      if (act === 'copy') { RX.keep(true); fill(); toast('已複製一份，請改「給誰」'); $('e-to').focus(); $('e-to').select(); }
+      else { fill(); toast('已開啟「' + RX.label(plan) + '」'); }
+    });
     $('e-items').addEventListener('click', function (e) {
       var b = e.target.closest('[data-act]');
       if (!b) return;
@@ -123,12 +145,7 @@
       plan.i[+e.target.closest('li').getAttribute('data-x')][f] = e.target.value;
       RX.save(plan); share();
     });
-    $('e-clear').addEventListener('click', function () {
-      if (!confirm('要清空這份菜單嗎？基本說明和所有項目都會移除。')) return;
-      plan = RX.blank(); RX.save(plan);
-      ['t', 'to', 'by', 'f', 'n'].forEach(function (k) { $('e-' + k).value = ''; });
-      renderItems();
-    });
+    $('e-clear').addEventListener('click', clearAll);
     $('e-copy').addEventListener('click', function () {
       var url = $('e-url').value, ok = function () { toast('連結已複製，貼到 LINE 就能傳'); };
       var fallback = function () { $('e-url').select(); try { document.execCommand('copy'); ok(); } catch (e) { toast('複製失敗，請長按連結手動複製'); } };
@@ -141,6 +158,37 @@
         navigator.share({ title: plan.t || DEF_T, text: shareText(), url: $('e-url').value }).catch(function () { /* 使用者取消 */ });
       });
     }
+  }
+  function clearAll() {
+    if (!RX.askFresh()) return;
+    fill(); toast('已換成一份空白的新菜單');
+  }
+  // 把目前的草稿（可能剛換成另一份存檔）重新畫到畫面上
+  function fill() {
+    plan = RX.load();
+    plan.i = plan.i.filter(known);
+    ['t', 'to', 'by', 'f', 'n'].forEach(function (k) { $('e-' + k).value = plan[k] || ''; });
+    renderItems();
+    renderLib();
+  }
+  function renderLib() {
+    var list = RX.lib(), cur = plan.sid, on = RX.filled(plan);
+    $('e-now').textContent = cur
+      ? '正在編輯：「' + RX.label(plan) + '」。這份已存檔，之後的修改會自動存。'
+      : (on ? '這份菜單還沒存檔。按「儲存這份菜單」，下次就能直接開來改，不用重排。' : '目前是一份空白的新菜單。排好後可以存起來，下次直接開來改。');
+    $('e-save').hidden = !!cur; $('e-save').disabled = !on;
+    $('e-saveas').hidden = !cur;
+    $('e-new').hidden = !on && !cur;
+    $('e-saved').innerHTML = list.map(function (e) {
+      var d = new Date(e.at), n = (e.p.i || []).length, me = e.id === cur;
+      return '<li data-id="' + esc(e.id) + '"' + (me ? ' class="cur"' : '') + '>' +
+        '<div class="p-sname"><b>' + esc(RX.label(e.p)) + '</b>' + (me ? '<em>編輯中</em>' : '') +
+          '<small>' + esc((e.p.to || '').trim() && (e.p.t || '').trim() ? e.p.t.trim() + '　·　' : '') + '共 ' + n + ' 項　·　' + (d.getMonth() + 1) + '/' + d.getDate() + ' 更新</small></div>' +
+        '<div class="p-sctl">' + (me ? '' : '<button type="button" class="btn" data-lib="open">開啟</button>') +
+          '<button type="button" class="btn" data-lib="copy">複製一份</button>' +
+          '<button type="button" class="btn danger" data-lib="del">刪除</button></div></li>';
+    }).join('');
+    $('e-saved').hidden = list.length === 0;
   }
   function renderItems() {
     var n = plan.i.length;
@@ -159,6 +207,7 @@
     $('e-empty').hidden = n > 0;
     $('e-clear').hidden = n === 0;
     share();
+    renderLib();
   }
   function shareText() {
     return (plan.to ? '給 ' + plan.to + ' 的' : '') + (plan.t || DEF_T) + '（共 ' + plan.i.length + ' 項，點開就能看動圖和做法）';

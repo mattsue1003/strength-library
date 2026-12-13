@@ -113,7 +113,7 @@
     var img = v.short && v.vthumb !== false ? 'oar2' : (v.short ? 'hqdefault' : 'mqdefault');
     return '<article class="card">' +
       '<button type="button" class="star" data-fav="' + v.id + '" aria-pressed="' + fav + '" aria-label="' +
-        (fav ? '取消收藏' : '加入收藏') + '">' + (fav ? '★' : '☆') + '</button>' +
+        (fav ? '從我的最愛移除' : '加入我的最愛') + '">' + (fav ? '★' : '☆') + '</button>' +
       '<button type="button" class="addrx" data-rx="v:' + v.id + '" aria-pressed="false" aria-label="加入運動菜單">＋</button>' +
       '<button type="button" class="cardbtn" data-open="' + i + '" data-vid="' + v.id + '">' +
         '<div class="thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + v.id + '/' + img + '.jpg" data-id="' + v.id + '">' +
@@ -146,7 +146,7 @@
     $('grid').innerHTML = html;
     $('empty').hidden = shown.length > 0;
     $('empty').textContent = state.favOnly && !Object.keys(favs).length
-      ? '還沒有收藏。點影片右上角的 ☆ 就能收藏到我的最愛；要傳給個案的請點 ＋ 加入運動菜單。'
+      ? '我的最愛還是空的。點影片右上角的 ☆ 就能收藏到我的最愛；要傳給個案的請點 ＋ 加入運動菜單。'
       : '找不到符合的影片，換個關鍵字或清除篩選試試。';
     var filtered = state.q || state.favOnly || FACETS.some(function (F) { return selected(F.key).length; });
     $('count').textContent = filtered ? '符合 ' + shown.length + ' 支（共 ' + VIDEOS.length + ' 支）' : '全部 ' + VIDEOS.length + ' 支';
@@ -221,7 +221,7 @@
   function syncModalFav() {
     var v = shown[current];
     if (!v) return;
-    $('m-fav').textContent = favs[v.id] ? '★ 已收藏' : '☆ 收藏';
+    $('m-fav').textContent = favs[v.id] ? '★ 已在我的最愛' : '☆ 加入我的最愛';
     $('m-fav').setAttribute('aria-pressed', !!favs[v.id]);
   }
   function closeModal() {
@@ -251,7 +251,7 @@
     var text = '居家肌力訓練影片清單（' + list.length + ' 支）\n\n' + list.map(function (v, i) {
       return (i + 1) + '. ' + v.clean + '｜' + v.channel + '\n' + ytUrl(v);
     }).join('\n\n');
-    copy(text, '已複製 ' + list.length + ' 支收藏的清單');
+    copy(text, '已複製 ' + list.length + ' 支我的最愛清單');
   });
   document.querySelector('.filters').addEventListener('click', function (e) {
     var b = e.target.closest('.chip');
@@ -269,7 +269,7 @@
       if (state.favOnly) { render(); return; }
       var on = !!favs[s.dataset.fav];
       s.setAttribute('aria-pressed', on);
-      s.setAttribute('aria-label', on ? '取消收藏' : '加入收藏');
+      s.setAttribute('aria-label', on ? '從我的最愛移除' : '加入我的最愛');
       s.textContent = on ? '★' : '☆';
       var n = Object.keys(favs).length;
       $('favCount').textContent = n ? '(' + n + ')' : '';

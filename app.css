@@ -450,3 +450,20 @@ a{color:var(--accent-deep)}
 .howto-go{margin-left:auto;font-weight:700;white-space:nowrap}
 @media (max-width:720px){.howto{font-size:14px;padding:12px 14px}.howto-go{margin-left:0;white-space:normal}}
 @media print{.howto{display:none!important}}
+
+/* ── 運動菜單存檔 ── */
+.p-lib{background:var(--soft)}
+.p-now{margin:0 0 14px;font-size:15px;line-height:1.6}
+.p-saved{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.p-saved li{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border-radius:16px;background:#fff;border:1.5px solid var(--line)}
+.p-saved li.cur{border-color:var(--accent)}
+.p-sname{flex:1 1 200px;min-width:0}
+.p-sname b{font-size:16px;font-weight:900;overflow-wrap:anywhere}
+.p-sname em{margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--accent);color:#fff;font-style:normal;font-size:12px;font-weight:700}
+.p-sname small{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+.p-sctl{display:flex;gap:6px;flex-wrap:wrap}
+.p-sctl .btn{cursor:pointer;padding:8px 14px;font-size:14px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.howto-clear{color:#a32a10;font-weight:700;cursor:pointer}
+@media print{.p-lib{display:none!important}}
+.btn[hidden],.link[hidden],.p-saved[hidden]{display:none!important}

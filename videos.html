@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=12">
+<link rel="stylesheet" href="app.css?v=13">
 </head>
 <body data-u="支" data-unit="支影片">
 <div class="nav">
@@ -59,7 +59,7 @@
       <span id="count" aria-live="polite"></span>
       <span class="status-actions">
         <button id="clear" class="link" type="button" hidden>清除篩選</button>
-        <button id="copyFav" class="link" type="button" hidden>複製收藏清單</button>
+        <button id="copyFav" class="link" type="button" hidden>複製我的最愛清單</button>
         <label class="sort">排序
           <select id="sort" aria-label="排序方式">
             <option value="views">觀看數多到少</option>
@@ -73,6 +73,7 @@
       <span><b class="hk plus">＋</b><span><strong>加入運動菜單</strong>：要傳給個案、家屬或學員的，點卡片右上角的＋</span></span>
       <span><b class="hk">☆</b><span><strong>加入我的最愛</strong>：自己常用、想留著備用的，點☆收藏，不會傳出去</span></span>
       <a class="howto-go" href="plan.html">挑好後到「運動菜單」調整劑量、產生連結</a>
+      <button id="rxclear" class="link howto-clear" type="button" hidden>全部清空，重新挑</button>
     </div>
     <div class="active" id="active"></div>
 
@@ -116,12 +117,12 @@
 </div>
 <div id="toast" class="toast" hidden></div>
 
-<script src="data.js?v=12"></script>
-<script src="moves-data.js?v=12"></script>
-<script src="app.js?v=12"></script>
+<script src="data.js?v=13"></script>
+<script src="moves-data.js?v=13"></script>
+<script src="app.js?v=13"></script>
 <script>[].forEach.call(document.querySelectorAll('.n-moves'),function(e){e.textContent=(window.STRENGTH_MOVES||[]).length});</script>
-<script src="ui.js?v=12"></script>
-<script src="rx.js?v=12"></script>
+<script src="ui.js?v=13"></script>
+<script src="rx.js?v=13"></script>
 <script>document.getElementById('tab-v').textContent=(window.STRENGTH_VIDEOS||[]).length;document.getElementById('tab-m').textContent=(window.STRENGTH_MOVES||[]).length;</script>
 <script src="https://mattsue1003.github.io/oth-report-button/report.js" data-site="居家肌力訓練資料庫" defer></script>
 <script>
