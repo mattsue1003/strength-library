@@ -3637,7 +3637,8 @@
   "avoid": "肩膀舉過頭會痛的人改做水瓶斜前舉。帶子要踩在腳掌中段，不要踩在腳尖。",
   "who": "man",
   "left": "front view, standing with feet hip-width apart on the middle of a red resistance band, both hands holding the band ends at shoulder height with elbows bent and pointing down",
-  "right": "front view, standing in the same spot on the red resistance band with both arms pressed straight up overhead holding the stretched band ends"
+  "right": "front view, standing in the same spot on the red resistance band with both arms pressed straight up overhead holding the stretched band ends",
+  "rev": 2
  },
  {
   "id": "wall_shoulder_tap",

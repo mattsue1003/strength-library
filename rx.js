@@ -1,7 +1,5 @@
 /* 運動菜單（開立用）：把動作／影片加進草稿，存在這台裝置的 localStorage。
    影片庫、動作圖鑑、plan.html 共用。卡片與視窗上的 [data-rx="m:ID"｜"v:ID"] 按鈕都由這裡處理。 */
-/* 重畫過的動作圖：加版本號，讓已經看過舊圖的瀏覽器重新抓 */
-window.STRENGTH_IMGREV = { band_overhead_press: 2 };
 (function () {
   'use strict';
   var KEY = 'strength-library-plan';

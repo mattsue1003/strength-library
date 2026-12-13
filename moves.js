@@ -23,7 +23,7 @@
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
   }
-  function img(m, k) { return 'img/' + encodeURIComponent(m.id) + (k === 'gif' ? '.gif' : '-' + k + '.jpg') + ((window.STRENGTH_IMGREV || {})[m.id] ? '?r=' + window.STRENGTH_IMGREV[m.id] : ''); }
+  function img(m, k) { return 'img/' + encodeURIComponent(m.id) + (k === 'gif' ? '.gif' : '-' + k + '.jpg') + (m.rev ? '?r=' + m.rev : '')   /* rev：圖重畫過就在 moves.json 加一號，讓瀏覽器重新抓 */; }
   function names(keys) { return keys.map(function (k) { return MUS[k]; }); }
 
   MOVES.forEach(function (m) {
