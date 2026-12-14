@@ -1617,8 +1617,9 @@
   "tip": "這是練從地上把東西拿起來的正確方式：折髖、背直、用腿和屁股出力。",
   "avoid": "骨質疏鬆與腰痛者一定要保持背打直；帶子要踩在腳掌中段。",
   "who": "woman",
-  "left": "side view, hinged forward at the hips with a flat back and slightly bent knees, standing on the middle of a red resistance band with both feet, hands gripping the band ends beside the knees",
-  "right": "side view, standing fully upright on the middle of the red resistance band, arms straight down holding the stretched band ends beside the hips, shoulders back"
+  "left": "side view, hinged forward at the hips with a flat back and slightly bent knees, arms hanging straight down, the middle of one long flat red resistance band that is an open strip with two free ends (not a closed loop) pinned flat under both shoes, the left hand holding only the left free end and the right hand holding only the right free end near the knees; the band runs straight up from under the feet to each hand on the same side, there is NO band between the two hands",
+  "right": "side view, the same person standing fully upright with shoulders back, arms straight down, each hand still holding its own end of the same red band beside the hips, the two band ends stretched straight from under the shoes to each hand, NO band connecting the two hands",
+  "rev": 1
  },
  {
   "id": "reverse_lunge",
