@@ -2061,7 +2061,7 @@ window.STRENGTH_MOVES = [
  },
  {
   "id": "band_bent_row",
-  "zh": "踩帶俯身划船",
+  "zh": "彈力帶俯身划船",
   "en": "Bent-Over Band Row",
   "parts": [
    "背部",
@@ -3277,7 +3277,7 @@ window.STRENGTH_MOVES = [
  },
  {
   "id": "band_overhead_press",
-  "zh": "踩帶肩推",
+  "zh": "彈力帶肩推",
   "en": "Standing Band Overhead Press",
   "parts": [
    "胸肩",
@@ -3368,7 +3368,7 @@ window.STRENGTH_MOVES = [
  },
  {
   "id": "band_curl",
-  "zh": "踩帶彎舉",
+  "zh": "彈力帶彎舉",
   "en": "Standing Band Biceps Curl",
   "parts": [
    "手臂握力"
@@ -4219,7 +4219,7 @@ window.STRENGTH_MOVES = [
  },
  {
   "id": "band_lateral_raise",
-  "zh": "踩帶側平舉",
+  "zh": "彈力帶側平舉",
   "en": "Band Lateral Raise",
   "parts": [
    "胸肩"
@@ -4448,7 +4448,7 @@ window.STRENGTH_MOVES = [
  },
  {
   "id": "band_squat",
-  "zh": "踩帶深蹲",
+  "zh": "彈力帶深蹲",
   "en": "Band Squat",
   "parts": [
    "大腿",
@@ -5082,7 +5082,7 @@ window.STRENGTH_MOVES = [
  },
  {
   "id": "band_overhead_triceps",
-  "zh": "踩帶過頭伸肘",
+  "zh": "彈力帶過頭伸肘",
   "en": "Band Overhead Triceps Extension",
   "parts": [
    "手臂握力"
