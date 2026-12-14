@@ -68,7 +68,7 @@
     return '<article class="card">' +
       '<button type="button" class="star" data-fav="' + esc(m.id) + '" aria-pressed="' + fav + '" aria-label="' +
         (fav ? '從我的最愛移除' : '加入我的最愛') + '">' + (fav ? '★' : '☆') + '</button>' +
-      '<button type="button" class="addrx" data-rx="m:' + esc(m.id) + '" aria-pressed="false" aria-label="加入運動菜單">＋</button>' +
+      '<button type="button" class="addrx" data-rx="m:' + esc(m.id) + '" aria-pressed="false" aria-label="加入運動選單">＋</button>' +
       '<button type="button" class="cardbtn" data-open="' + i + '" data-mid="' + esc(m.id) + '">' +
         '<div class="thumb"><img loading="lazy" alt="" src="' + img(m, 2) + '" data-still="' + img(m, 2) + '" data-gif="' + img(m, 'gif') + '">' +
         '<span class="badge" data-p="' + esc(m.parts[0]) + '">' + esc(m.parts[0]) + '</span><span class="badge gif">GIF</span></div>' +
@@ -102,7 +102,7 @@
     $('grid').innerHTML = html;
     $('empty').hidden = shown.length > 0;
     $('empty').textContent = state.favOnly && !Object.keys(favs).length
-      ? '我的最愛還是空的。點動作右上角的 ☆ 就能收藏到我的最愛；要傳給個案的請點 ＋ 加入運動菜單。'
+      ? '我的最愛還是空的。點動作右上角的 ☆ 就能收藏到我的最愛；要傳給個案的請點 ＋ 加入運動選單。'
       : '找不到符合的動作，換個關鍵字或清除篩選試試。';
     var filtered = state.q || state.favOnly || FACETS.some(function (F) { return selected(F.key).length; });
     $('count').textContent = filtered ? '符合 ' + shown.length + ' 個（共 ' + MOVES.length + ' 個）' : '全部 ' + MOVES.length + ' 個，依主要部位排列';

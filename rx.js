@@ -1,4 +1,4 @@
-/* 運動菜單（開立用）：把動作／影片加進草稿，存在這台裝置的 localStorage。
+/* 運動選單（開立用）：把動作／影片加進草稿，存在這台裝置的 localStorage。
    影片庫、動作圖鑑、plan.html 共用。卡片與視窗上的 [data-rx="m:ID"｜"v:ID"] 按鈕都由這裡處理。 */
 (function () {
   'use strict';
@@ -23,14 +23,14 @@
     sync();
   }
 
-  // ── 存檔：依個案存多份菜單，同樣只存在這台裝置
+  // ── 存檔：依個案存多份選單，同樣只存在這台裝置
   var LKEY = 'strength-library-plans';
   function snap(p) { var c = JSON.parse(JSON.stringify(p)); delete c.sid; return c; }
   function lib() {
     try { var a = JSON.parse(localStorage.getItem(LKEY)); return Array.isArray(a) ? a : []; } catch (e) { return []; }
   }
   function setLib(a) { try { localStorage.setItem(LKEY, JSON.stringify(a)); } catch (e) { /* 無痕模式 */ } }
-  function label(p) { return (p.to || '').trim() || (p.t || '').trim() || '未命名菜單'; }
+  function label(p) { return (p.to || '').trim() || (p.t || '').trim() || '未命名選單'; }
   function filled(p) { return p.i.length > 0 || ['t', 'to', 'by', 'f', 'n'].some(function (k) { return (p[k] || '').trim(); }); }
   function keep(asNew) {
     var p = load(), a = lib();
@@ -56,13 +56,13 @@
     if (p.sid === id) { delete p.sid; save(p); }
   }
   function fresh() { mem = blank(); save(mem); }
-  // 全部清空、重新開始：已存檔的那一份會留著，只是換成一份空白的新菜單
+  // 全部清空、重新開始：已存檔的那一份會留著，只是換成一份空白的新選單
   function askFresh() {
     var p = load();
     if (!filled(p) && !p.sid) return false;
     var msg = p.sid
-      ? '要換成一份空白的新菜單嗎？\n「' + label(p) + '」已經存檔，不會被刪掉，之後可以在「運動菜單」頁再開啟。'
-      : '要全部清空、重新開始嗎？\n這份菜單還沒存檔，基本說明和所有項目都會移除。';
+      ? '要換成一份空白的新選單嗎？\n「' + label(p) + '」已經存檔，不會被刪掉，之後可以在「運動選單」頁再開啟。'
+      : '要全部清空、重新開始嗎？\n這份選單還沒存檔，基本說明和所有項目都會移除。';
     if (!confirm(msg)) return false;
     fresh();
     return true;
@@ -89,7 +89,7 @@
     return JSON.parse(decodeURIComponent(escape(atob(s))));
   }
 
-  // ── 畫面同步：按鈕狀態＋右下角的「運動菜單」浮動鈕
+  // ── 畫面同步：按鈕狀態＋右下角的「運動選單」浮動鈕
   var fab = null;
   function sync() {
     var p = load();
@@ -98,10 +98,10 @@
       b.setAttribute('aria-pressed', on);
       if (b.classList.contains('addrx')) {
         b.textContent = on ? '✓' : '＋';
-        b.setAttribute('aria-label', on ? '從運動菜單移除' : '加入運動菜單');
-        b.title = on ? '已在運動菜單，點一下移除' : '加入運動菜單';
+        b.setAttribute('aria-label', on ? '從運動選單移除' : '加入運動選單');
+        b.title = on ? '已在運動選單，點一下移除' : '加入運動選單';
       } else {
-        b.textContent = on ? '✓ 已在運動菜單' : '＋ 加入運動菜單';
+        b.textContent = on ? '✓ 已在運動選單' : '＋ 加入運動選單';
       }
     });
     var clr = document.getElementById('rxclear');
@@ -117,8 +117,8 @@
     fab = document.createElement('a');
     fab.className = 'rxfab';
     fab.href = 'plan.html';
-    fab.innerHTML = '<span>運動菜單</span><b>0</b>';
-    fab.setAttribute('aria-label', '開啟運動菜單，產生給個案的分享網頁');
+    fab.innerHTML = '<span>運動選單</span><b>0</b>';
+    fab.setAttribute('aria-label', '開啟運動選單，產生給個案的分享網頁');
     document.body.appendChild(fab);
     document.addEventListener('click', function (e) {
       var b = e.target.closest('[data-rx]');
@@ -127,7 +127,7 @@
       var added = toggle(b.getAttribute('data-rx'));
       var t = document.getElementById('toast');
       if (t) {
-        t.textContent = added ? '已加入運動菜單（共 ' + load().i.length + ' 項）' : '已從運動菜單移除';
+        t.textContent = added ? '已加入運動選單（共 ' + load().i.length + ' 項）' : '已從運動選單移除';
         t.hidden = false;
         clearTimeout(init.timer);
         init.timer = setTimeout(function () { t.hidden = true; }, 2000);
@@ -137,7 +137,7 @@
     if (clr) clr.addEventListener('click', function () {
       if (!askFresh()) return;
       var t = document.getElementById('toast');
-      if (t) { t.textContent = '運動菜單已清空'; t.hidden = false; clearTimeout(init.timer); init.timer = setTimeout(function () { t.hidden = true; }, 2000); }
+      if (t) { t.textContent = '運動選單已清空'; t.hidden = false; clearTimeout(init.timer); init.timer = setTimeout(function () { t.hidden = true; }, 2000); }
     });
     var grid = document.getElementById('grid');
     if (grid && window.MutationObserver) new MutationObserver(sync).observe(grid, { childList: true });

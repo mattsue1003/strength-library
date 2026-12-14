@@ -1,11 +1,11 @@
-/* plan.html：沒有 #p= 時是「開立」編輯畫面；有 #p= 時是對方看到的菜單。 */
+/* plan.html：沒有 #p= 時是「開立」編輯畫面；有 #p= 時是對方看到的選單。 */
 (function () {
   'use strict';
   var MOVES = {}, VIDEOS = {}, MUS = window.STRENGTH_MUSCLES || {};
   (window.STRENGTH_MOVES || []).forEach(function (m) { MOVES[m.id] = m; });
   (window.STRENGTH_VIDEOS || []).forEach(function (v) { VIDEOS[v.id] = v; });
   var $ = function (id) { return document.getElementById(id); };
-  var DEF_T = '居家肌力運動菜單', DEF_F = '每週 2–3 天，同一部位隔一天再練';
+  var DEF_T = '居家肌力運動選單', DEF_F = '每週 2–3 天，同一部位隔一天再練';
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
@@ -30,10 +30,10 @@
   // ═══ 檢視 ═══
   function showView(p) {
     var items = (p.i || []).map(function (a) { return { k: a[0], id: a[1], d: a[2] || '', n: a[3] || '' }; }).filter(known);
-    document.title = (p.t || DEF_T) + '｜運動菜單';
+    document.title = (p.t || DEF_T) + '｜運動選單';
     $('p-tabs').hidden = true;
     $('v-title').textContent = p.t || DEF_T;
-    $('v-eyebrow').textContent = p.to ? '給 ' + p.to + ' 的運動菜單' : '我的運動菜單';
+    $('v-eyebrow').textContent = p.to ? '給 ' + p.to + ' 的運動選單' : '我的運動選單';
     var meta = [];
     if (p.by) meta.push('提供者：' + p.by);
     if (p.d) meta.push(p.d.replace(/-/g, '/') + ' 開立');
@@ -120,7 +120,7 @@
         RX.drop(id); fill(); toast('已刪除存檔');
         return;
       }
-      if (!plan.sid && RX.filled(plan) && !confirm('目前這份菜單還沒存檔，開啟別份會把它蓋掉。要繼續嗎？')) return;
+      if (!plan.sid && RX.filled(plan) && !confirm('目前這份選單還沒存檔，開啟別份會把它蓋掉。要繼續嗎？')) return;
       RX.open(id);
       if (act === 'copy') { RX.keep(true); fill(); toast('已複製一份，請改「給誰」'); $('e-to').focus(); $('e-to').select(); }
       else { fill(); toast('已開啟「' + RX.label(plan) + '」'); }
@@ -161,7 +161,7 @@
   }
   function clearAll() {
     if (!RX.askFresh()) return;
-    fill(); toast('已換成一份空白的新菜單');
+    fill(); toast('已換成一份空白的新選單');
   }
   // 把目前的草稿（可能剛換成另一份存檔）重新畫到畫面上
   function fill() {
@@ -175,7 +175,7 @@
     var list = RX.lib(), cur = plan.sid, on = RX.filled(plan);
     $('e-now').textContent = cur
       ? '正在編輯：「' + RX.label(plan) + '」。這份已存檔，之後的修改會自動存。'
-      : (on ? '這份菜單還沒存檔。按「儲存這份菜單」，下次就能直接開來改，不用重排。' : '目前是一份空白的新菜單。排好後可以存起來，下次直接開來改。');
+      : (on ? '這份選單還沒存檔。按「儲存這份選單」，下次就能直接開來改，不用重排。' : '目前是一份空白的新選單。排好後可以存起來，下次直接開來改。');
     $('e-save').hidden = !!cur; $('e-save').disabled = !on;
     $('e-saveas').hidden = !cur;
     $('e-new').hidden = !on && !cur;
